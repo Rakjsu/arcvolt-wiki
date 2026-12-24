@@ -1,4 +1,5 @@
-// The language: the button remembers the choice. A first visit goes to the language of the browser, when the wiki has it.
+// The language: every link from outside opens the English page, which goes to the language chosen in the button or, before any
+// choice, to the language of the browser.
 const here = document.documentElement.dataset.language
 const words = JSON.parse(document.body.dataset.words)
 const root = here === 'en' ? '' : '../'
@@ -13,10 +14,9 @@ for (const link of links) {
     link.hash = location.hash
   })
 }
-if (here === 'en' && !saved.get()) {
-  const wanted = (navigator.languages ?? []).map(code => code.slice(0, 2)).find(code => links.some(link => link.dataset.language === code))
-  if (wanted) saved.set(wanted)
-  if (wanted && wanted !== here) location.replace(links.find(link => link.dataset.language === wanted).href + location.hash)
+if (here === 'en') {
+  const link = [saved.get(), ...(navigator.languages ?? [])].map(code => links.find(link => link.dataset.language === code?.slice(0, 2))).find(Boolean)
+  if (link && link.dataset.language !== here) location.replace(link.href + location.hash)
 }
 const picker = document.querySelector('.languages')
 addEventListener('click', event => { if (!picker.contains(event.target)) picker.open = false })
