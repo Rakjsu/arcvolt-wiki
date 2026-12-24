@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Config file | Arcvolt Core wiki</title>
+<meta name="description" content="Every option in arcvolt_core-common.toml, with its default and range.">
+<meta property="og:title" content="Config file | Arcvolt Core wiki">
+<meta property="og:description" content="Every option in arcvolt_core-common.toml, with its default and range.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/config.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/config.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/config.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/config.html">
+<link rel="icon" href="img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-config" data-words="{&quot;point&quot;: &quot;Point at a block to see its name.&quot;, &quot;layer&quot;: &quot;Layer {n}&quot;, &quot;floor&quot;: &quot;Layer {n}, the floor&quot;, &quot;roof&quot;: &quot;Layer {n}, the roof&quot;, &quot;copy&quot;: &quot;Copy&quot;, &quot;copied&quot;: &quot;Copied&quot;, &quot;press&quot;: &quot;Press Ctrl+C&quot;}">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>English</span><b class="hidden">Change language</b></summary>
+    <ul><li><a href='config.html' data-language='en' lang='en' hreflang='en' aria-current=true>English</a></li><li><a href='pt/config.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='es/config.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='ru/config.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Pages</summary>
+    <nav aria-label="Wiki pages"><ul><li><a href='index.html'><img src='img/arc_core.png' alt='' width='24' height='24'>Home</a></li><li><a href='inputs.html'><img src='img/arc_coupler.png' alt='' width='24' height='24'>Rotation, source and mana</a></li><li><a href='engine.html'><img src='img/arc_engine.png' alt='' width='24' height='24'>Convergence Engine</a></li><li><a href='difficulty.html'><img src='img/arc_boss.png' alt='' width='24' height='24'>Changes to the game</a></li><li><a href='config.html' aria-current=page><img src='img/arc_gear.png' alt='' width='24' height='24'>Config file</a><ul><li><a href='#general'>General</a></li><li><a href='#fighters'>Dimensions and bosses</a></li><li><a href='#team'>Groups</a></li><li><a href='#engine'>Convergence Engine</a></li></ul></li><li><a href='pack-makers.html'><img src='img/arc_fixed.png' alt='' width='24' height='24'>For pack makers</a></li><li><a href='troubleshooting.html'><img src='img/arc_bug.png' alt='' width='24' height='24'>Troubleshooting</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Config file</h1>
+<p class="lead">The game writes <code>config/arcvolt_core-common.toml</code> the first time it runs with the mod. Close the game or the server, edit the file, and start again.</p>
+<p>In multiplayer, the file on the server decides.</p>
+
+<h2 id="general">General</h2>
+<p>These two are at the top of the file, outside any section.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Option</th><th scope="col">Default</th><th scope="col">Range</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><td><code>monster_cap</code></td><td><code>105</code></td><td>1 to 1000</td><td>How many monsters the game tries to keep around. Without the mod it is 70.</td></tr>
+<tr><td><code>max_wounds</code></td><td><code>3</code></td><td>0 to 9</td><td>Hearts a player can lose by dying. 0 turns this off, and players who had lost hearts get them back the next time they join.</td></tr>
+</tbody></table></div>
+
+<h2 id="fighters">Dimensions and bosses</h2>
+<p>Each dimension and each boss has two numbers. The <a href="difficulty.html">defaults are here</a>.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Option</th><th scope="col">Under <code>[dimensions]</code></th><th scope="col">Under <code>[bosses]</code></th></tr></thead>
+<tbody>
+<tr><td><code>health</code></td><td>How many times tougher the monsters are, from 0.1 to 100</td><td>The final health of the boss, from 1 to 1,000,000</td></tr>
+<tr><td><code>damage</code></td><td colspan="2">How many times harder they hit players, from 0 to 100</td></tr>
+</tbody></table></div>
+<p>You can change the entries in the file, but not add new ones: the game removes names the mod does not know.</p>
+
+<h2 id="team">Groups</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Option in <code>[team]</code></th><th scope="col">Default</th><th scope="col">Range</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>0 to 256</td><td>How close, in blocks, a player must be to count.</td></tr>
+<tr><td><code>limit</code></td><td><code>4</code></td><td>1 to 100</td><td>Players beyond this number add nothing.</td></tr>
+<tr><td><code>health_per_player</code></td><td><code>0.5</code></td><td>0 to 10</td><td>Share of the boss's health that each extra player adds. Cataclysm bosses, such as The Harbinger, ignore it.</td></tr>
+</tbody></table></div>
+
+<h2 id="engine">Convergence Engine</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Option in <code>[convergence]</code></th><th scope="col">Default</th><th scope="col">Range</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><td><code>boss</code></td><td colspan="2"><code>"cataclysm:the_harbinger"</code></td><td>The entity the Engine calls. If it does not exist, no recipe starts.</td></tr>
+<tr><td><code>distance</code></td><td><code>14</code></td><td>4 to 48</td><td>How far in front of the controller the game starts to look for a spot. Without room there, the boss appears up to 12 blocks farther, or up to 8 to the side.</td></tr>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>8 to 256</td><td>How close a player must be for the boss to come. When it dies, players this close share the victory with the ones who hit it.</td></tr>
+<tr><td><code>stuck_seconds</code></td><td><code>10</code></td><td>1 to 600</td><td>Seconds without seeing the nearest player before the boss teleports.</td></tr>
+<tr><td><code>rewards</code></td><td colspan="2"><a href="engine.html#rewards">13 creative items</a></td><td>Items each player gets once, with the first trophy, written like <code>"gtceu:creative_energy"</code>, in lowercase. An empty list gives only the trophy. Players who already got their items do not get the new ones.</td></tr>
+<tr><td><code>no_griefing</code></td><td colspan="2">The Harbinger and its death laser</td><td>Entities that the game does not let break or burn blocks. The Harbinger's lasers also depend on the setting below.</td></tr>
+</tbody></table></div>
+<p>The Harbinger's lasers follow <code>no_griefing</code> only while <code>ignore_mobgriefing</code> is <code>false</code> for the Harbinger in <code>config/cataclysm-common.toml</code>. Its damage is in that file too.</p>
+<p>To use another boss, write its entity name. Add it to <code>no_griefing</code> too, with anything it shoots, or it can break your base:</p>
+<figure class="code"><figcaption>config/arcvolt_core-common.toml</figcaption><pre tabindex="0"><code>[convergence]
+	boss = "minecraft:wither"
+	no_griefing = ["minecraft:wither", "minecraft:wither_skull"]</code></pre></figure>
+<footer>
+  <p>This wiki describes Arcvolt Core 0.6 for Minecraft 1.20.1 (Forge). Stuck, or found something wrong here? Ask on <a href="https://discord.gg/yPHehdCnrg">Discord</a>.</p>
+  <p>Arcvolt Core is free software under the LGPLv3, built on GregTech CEu Modern, Create, Ars Nouveau and Botania. It is not made or endorsed by their authors, by Mojang or by Microsoft.</p>
+</footer>
+</main>
+<script src="wiki.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR" data-language="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motor de Convergência | Wiki do Arcvolt Core</title>
+<meta name="description" content="Como montar o Motor de Convergência 5x5x5, alimentar e enfrentar o chefe que ele chama.">
+<meta property="og:title" content="Motor de Convergência | Wiki do Arcvolt Core">
+<meta property="og:description" content="Como montar o Motor de Convergência 5x5x5, alimentar e enfrentar o chefe que ele chama.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/engine.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/engine.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/engine.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/engine.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-engine" data-words="{&quot;point&quot;: &quot;Aponte para um bloco para ver o nome dele.&quot;, &quot;layer&quot;: &quot;Camada {n}&quot;, &quot;floor&quot;: &quot;Camada {n}, o chão&quot;, &quot;roof&quot;: &quot;Camada {n}, o teto&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Aperte Ctrl+C&quot;}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki do Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Português</span><b class="hidden">Mudar o idioma</b></summary>
+    <ul><li><a href='../engine.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/engine.html' data-language='pt' lang='pt-BR' hreflang='pt-BR' aria-current=true>Português</a></li><li><a href='../es/engine.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/engine.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas da wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Início</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotação, Source e mana</a></li><li><a href='engine.html' aria-current=page><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergência</a><ul><li><a href='#build'>Monte</a></li><li><a href='#parts'>Peças</a></li><li><a href='#run'>Faça funcionar</a></li><li><a href='#boss'>O chefe</a></li><li><a href='#rewards'>Recompensas</a></li><li><a href='#messages'>O que a tela diz</a></li></ul></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Mudanças no jogo</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Arquivo de configuração</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para quem faz modpacks</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solução de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Motor de Convergência</h1>
+<p class="lead">Uma máquina 5x5x5 que gasta rotação, Source, mana e energia ao mesmo tempo. Quando a receita termina, um chefe aparece na frente dela.</p>
+<figure><img src="../img/core.webp" width="1580" height="380" alt="Dentro da câmara: três feixes de luz alimentam um núcleo que cresce e fica vermelho perto do fim."><figcaption>O começo, o meio e o fim de uma receita, vistos através do Laminated Glass (vidro do GregTech).</figcaption></figure>
+
+<h2 id="build">Monte</h2>
+<p>Escolha uma camada para ver onde vai cada bloco. Esse desenho funciona no jogo do jeito que está. Você também pode trocar as entradas de lugar: serve qualquer ponto das paredes ou das arestas. Uma parede é o meio 3x3 de um lado, e uma aresta é a linha de blocos entre dois cantos.</p>
+<div class="builder" id="builder">
+  <div class="layers" role="group" aria-label="Camada"></div>
+  <div class="floor"><p class="where">Fundo</p><div class="tiles"></div><p class="where">Frente, onde o chefe aparece</p></div>
+  <div class="legend"><p class="told" aria-live="polite">Aponte para um bloco para ver o nome dele.</p><ul></ul></div>
+  <noscript>O visualizador de camadas precisa de JavaScript. A lista abaixo tem todas as peças.</noscript>
+</div>
+<script type="application/json" id="engine-data">{"layers": [[["corner", "energy", "casing", "energy", "corner"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["corner", "casing", "casing", "casing", "corner"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "bus_out", "casing", "bus_in", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "casing", "controller", "casing", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "casing", "casing", "casing", "casing"]], [["corner", "casing", "casing", "casing", "corner"], ["casing", "glass", "glass", "glass", "casing"], ["casing", "mana", "glass", "mana", "casing"], ["casing", "glass", "glass", "glass", "casing"], ["corner", "casing", "casing", "casing", "corner"]]], "names": {"corner": "LuV Machine Casing", "casing": "Robust Tungstensteel Machine Casing", "glass": "Laminated Glass", "air": "Câmara vazia", "energy": "LuV Energy Hatch", "bus_in": "Input Bus", "bus_out": "Output Bus", "kinetic": "Entrada de Rotação", "source": "Entrada de Source", "mana": "Entrada de Mana", "controller": "Motor de Convergência"}}</script>
+
+<h2 id="parts">Peças</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Peça</th><th scope="col">Quantas</th><th scope="col">Onde</th></tr></thead>
+<tbody>
+<tr><td>Motor de Convergência (Convergence Engine)</td><td>1</td><td>No centro da frente</td></tr>
+<tr><td>LuV Machine Casing (revestimento da máquina)</td><td>8</td><td>Os cantos</td></tr>
+<tr><td>Energy Hatch (entrada de energia), de LuV a UV</td><td>2 a 4</td><td>Paredes ou arestas</td></tr>
+<tr><td>Entrada de Rotação (Kinetic Input Hatch)</td><td>3 ou 4</td><td>Paredes ou arestas</td></tr>
+<tr><td>Entrada de Source (Source Input Hatch)</td><td>2</td><td>Paredes ou arestas</td></tr>
+<tr><td>Entrada de Mana (Mana Input Hatch)</td><td>2</td><td>Paredes ou arestas</td></tr>
+<tr><td>Input Bus (entrada de itens), de qualquer tier</td><td>1</td><td>Paredes ou arestas</td></tr>
+<tr><td>Output Bus (saída de itens), de qualquer tier</td><td>1</td><td>Paredes ou arestas</td></tr>
+<tr><td>Robust Tungstensteel Machine Casing</td><td>Até 78</td><td>Todo o resto</td></tr>
+<tr><td>Laminated Glass</td><td>Quantos você quiser</td><td>Só nas paredes, no lugar de revestimentos</td></tr>
+</tbody></table></div>
+<p>A câmara 3x3x3 no meio precisa ficar vazia. Nada fora dessa lista serve: com uma Maintenance Hatch (peça de manutenção do GregTech), por exemplo, a máquina não se forma.</p>
+
+<h2 id="run">Faça funcionar</h2>
+<p>O mod não traz receita para o Motor, porque o preço quem define é o modpack. No pack <strong>Arcvolt</strong>, a receita começa sozinha assim que tudo abaixo está no lugar. Ela dura três minutos e custa:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Entrada</th><th scope="col">Quantidade</th><th scope="col">O que isso significa</th></tr></thead>
+<tbody>
+<tr><td>Quantum Star</td><td>1</td><td>No Input Bus</td></tr>
+<tr class="rotation"><td>Rotação</td><td>24.576 SU, o tempo todo</td><td>Três acopladores a 256 RPM</td></tr>
+<tr class="source"><td>Source</td><td>20.000</td><td>As duas Entradas de Source cheias</td></tr>
+<tr class="mana"><td>Mana</td><td>200.000</td><td>As duas Entradas de Mana cheias</td></tr>
+<tr><td>Energia</td><td>61.440 EU/t</td><td>Duas LuV Energy Hatch</td></tr>
+</tbody></table></div>
+<p>Se a rotação parar, a receita espera e guarda o progresso. Perto do fim, a luz na câmara fica vermelha: prepare-se para a luta. A receita também deixa Dark Ashes no Output Bus.</p>
+
+<h2 id="boss">O chefe</h2>
+<p>O chefe aparece em campo aberto, a cerca de 14 blocos na frente da máquina. Ele precisa de chão firme, sem água, e de espaço para o corpo. Só vem quando alguém está a até 48 blocos e a dificuldade está acima da Pacífica. Até lá, ele espera, mesmo se você reiniciar o jogo.</p>
+<ul>
+  <li>Cada receita chama um chefe. A próxima receita não começa, e não gasta nada, até esse chefe sumir.</li>
+  <li>Com a configuração padrão, o Harbinger não quebra nem queima blocos, então sua base está a salvo dele.</li>
+  <li>Paredes não o seguram. Se ele ficar 10 segundos sem ver o jogador mais próximo, a até 48 blocos, ele se teletransporta para alguns blocos de distância desse jogador.</li>
+  <li>Se você quebrar o controlador depois que a receita termina e antes de o chefe aparecer, o item que ela usou volta para você, a Quantum Star no pack Arcvolt. O Source, a mana e a energia se perdem.</li>
+</ul>
+
+<h2 id="rewards">Recompensas</h2>
+<p>Você ganha as recompensas se acertar o chefe pelo menos uma vez, mesmo que morra ou saia antes do fim. Também ganha se estiver a até 48 blocos do chefe quando ele morrer e outro jogador tiver batido nele. Se você estiver morto ou offline nesse momento, as recompensas esperam por você.</p>
+<ul>
+  <li><strong>Troféu do Harbinger</strong>: um para cada vitória.</li>
+  <li><strong>Itens criativos</strong>: uma vez por jogador, junto com o primeiro troféu. São os blocos do modo criativo que nunca acabam, como energia e armazenamento infinitos.</li>
+</ul>
+<div class='table '><table><thead><tr><th scope='col'>Mod</th><th scope='col'>Itens</th></tr></thead><tbody><tr><td>GregTech</td><td>Creative Energy, Creative Chest, Creative Tank, Creative Data Access Hatch, Creative Computation Provider</td></tr><tr><td>Create</td><td>Motor Criativo, Caixa Criativa, Tanque de Fluidos Criativo</td></tr><tr><td>Ars Nouveau</td><td>Jarro de source criativa</td></tr><tr><td>Botania</td><td>O Eterno Poço da Culpa</td></tr><tr><td>Applied Energistics 2</td><td>Célula Criativa de Energia, Célula Criativa de Armazenamento de Itens, Célula Criativa de Armazenamento de Fluidos</td></tr></tbody></table></div>
+<p>Itens de mods que você não tem são ignorados. Você pode <a href="config.html#engine">mudar a lista</a>.</p>
+<p>Uma vitória na dificuldade Pacífica não dá nada, e golpes de máquinas, como o Implantador do Create, não contam.</p>
+
+<h2 id="messages">O que a tela diz</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Mensagem</th><th scope="col">O que fazer</th></tr></thead>
+<tbody>
+<tr><td>Receita pronta. O chefe espera alguém a até 48 blocos.</td><td>Chegue mais perto.</td></tr>
+<tr><td>Receita pronta. O chefe espera a dificuldade sair do Pacífico.</td><td>Aumente a dificuldade.</td></tr>
+<tr><td>Receita pronta, mas não há chão livre na frente do Motor.</td><td>Limpe uma área plana na frente do controlador, a partir de 14 blocos de distância.</td></tr>
+<tr><td>O chefe foi visto por último em X, Y, Z. A próxima receita espera ele sumir.</td><td>Vá até lá e termine a luta.</td></tr>
+<tr><td>O chefe "…" não existe, então nenhuma receita começa. Corrija em arcvolt_core-common.toml.</td><td>Instale o mod que tem o chefe, ou escolha outro no <a href="config.html#engine">arquivo de configuração</a>.</td></tr>
+</tbody></table></div>
+<figure><img src="../img/front.webp" width="1024" height="234" alt="A frente do controlador em três estados: escura, brilhante e fraca."><figcaption>A frente do controlador: parado, funcionando e esperando por algo.</figcaption></figure>
+<footer>
+  <p>Esta wiki descreve o Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). Travou em algo ou achou um erro aqui? Pergunte no <a href="https://discord.gg/yPHehdCnrg">Discord</a>, onde se fala inglês e português.</p>
+  <p>O Arcvolt Core é software livre sob a LGPLv3, feito sobre GregTech CEu Modern, Create, Ars Nouveau e Botania. Ele não é feito nem aprovado pelos autores desses mods, pela Mojang ou pela Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

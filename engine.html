@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convergence Engine | Arcvolt Core wiki</title>
+<meta name="description" content="How to build the 5x5x5 Convergence Engine, feed it and fight the boss it calls.">
+<meta property="og:title" content="Convergence Engine | Arcvolt Core wiki">
+<meta property="og:description" content="How to build the 5x5x5 Convergence Engine, feed it and fight the boss it calls.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/engine.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/engine.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/engine.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/engine.html">
+<link rel="icon" href="img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-engine" data-words="{&quot;point&quot;: &quot;Point at a block to see its name.&quot;, &quot;layer&quot;: &quot;Layer {n}&quot;, &quot;floor&quot;: &quot;Layer {n}, the floor&quot;, &quot;roof&quot;: &quot;Layer {n}, the roof&quot;, &quot;copy&quot;: &quot;Copy&quot;, &quot;copied&quot;: &quot;Copied&quot;, &quot;press&quot;: &quot;Press Ctrl+C&quot;}">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>English</span><b class="hidden">Change language</b></summary>
+    <ul><li><a href='engine.html' data-language='en' lang='en' hreflang='en' aria-current=true>English</a></li><li><a href='pt/engine.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='es/engine.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='ru/engine.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Pages</summary>
+    <nav aria-label="Wiki pages"><ul><li><a href='index.html'><img src='img/arc_core.png' alt='' width='24' height='24'>Home</a></li><li><a href='inputs.html'><img src='img/arc_coupler.png' alt='' width='24' height='24'>Rotation, source and mana</a></li><li><a href='engine.html' aria-current=page><img src='img/arc_engine.png' alt='' width='24' height='24'>Convergence Engine</a><ul><li><a href='#build'>Build it</a></li><li><a href='#parts'>Parts</a></li><li><a href='#run'>Run it</a></li><li><a href='#boss'>The boss</a></li><li><a href='#rewards'>Rewards</a></li><li><a href='#messages'>What the screen says</a></li></ul></li><li><a href='difficulty.html'><img src='img/arc_boss.png' alt='' width='24' height='24'>Changes to the game</a></li><li><a href='config.html'><img src='img/arc_gear.png' alt='' width='24' height='24'>Config file</a></li><li><a href='pack-makers.html'><img src='img/arc_fixed.png' alt='' width='24' height='24'>For pack makers</a></li><li><a href='troubleshooting.html'><img src='img/arc_bug.png' alt='' width='24' height='24'>Troubleshooting</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Convergence Engine</h1>
+<p class="lead">A 5x5x5 machine that spends rotation, source, mana and energy at the same time. When its recipe ends, a boss appears in front of it.</p>
+<figure><img src="img/core.webp" width="1580" height="380" alt="Inside the chamber: three streams of light feed a core that grows, and turns red near the end."><figcaption>The start, the middle and the end of a recipe, seen through Laminated Glass.</figcaption></figure>
+
+<h2 id="build">Build it</h2>
+<p>Pick a layer to see where each block goes. This layout runs in the game as it is. You can also move the hatches around: any spot on the walls or edges works. A wall is the 3x3 middle of a side, and an edge is the line of blocks between two corners.</p>
+<div class="builder" id="builder">
+  <div class="layers" role="group" aria-label="Layer"></div>
+  <div class="floor"><p class="where">Back</p><div class="tiles"></div><p class="where">Front, where the boss appears</p></div>
+  <div class="legend"><p class="told" aria-live="polite">Point at a block to see its name.</p><ul></ul></div>
+  <noscript>The layer viewer needs JavaScript. The list below has every part.</noscript>
+</div>
+<script type="application/json" id="engine-data">{"layers": [[["corner", "energy", "casing", "energy", "corner"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["corner", "casing", "casing", "casing", "corner"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "bus_out", "casing", "bus_in", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "casing", "controller", "casing", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "casing", "casing", "casing", "casing"]], [["corner", "casing", "casing", "casing", "corner"], ["casing", "glass", "glass", "glass", "casing"], ["casing", "mana", "glass", "mana", "casing"], ["casing", "glass", "glass", "glass", "casing"], ["corner", "casing", "casing", "casing", "corner"]]], "names": {"corner": "LuV Machine Casing", "casing": "Robust Tungstensteel Machine Casing", "glass": "Laminated Glass", "air": "Empty chamber", "energy": "LuV Energy Hatch", "bus_in": "Input Bus", "bus_out": "Output Bus", "kinetic": "Kinetic Input Hatch", "source": "Source Input Hatch", "mana": "Mana Input Hatch", "controller": "Convergence Engine"}}</script>
+
+<h2 id="parts">Parts</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Part</th><th scope="col">How many</th><th scope="col">Where</th></tr></thead>
+<tbody>
+<tr><td>Convergence Engine</td><td>1</td><td>Center of the front</td></tr>
+<tr><td>LuV Machine Casing</td><td>8</td><td>The corners</td></tr>
+<tr><td>Energy Hatch, LuV to UV</td><td>2 to 4</td><td>Walls or edges</td></tr>
+<tr><td>Kinetic Input Hatch</td><td>3 or 4</td><td>Walls or edges</td></tr>
+<tr><td>Source Input Hatch</td><td>2</td><td>Walls or edges</td></tr>
+<tr><td>Mana Input Hatch</td><td>2</td><td>Walls or edges</td></tr>
+<tr><td>Input Bus, any tier</td><td>1</td><td>Walls or edges</td></tr>
+<tr><td>Output Bus, any tier</td><td>1</td><td>Walls or edges</td></tr>
+<tr><td>Robust Tungstensteel Machine Casing</td><td>Up to 78</td><td>All that is left</td></tr>
+<tr><td>Laminated Glass</td><td>As many as you like</td><td>Walls only, in place of casings</td></tr>
+</tbody></table></div>
+<p>The 3x3x3 chamber in the middle must be empty. Nothing outside this list fits: with a Maintenance Hatch, for example, the machine does not form.</p>
+
+<h2 id="run">Run it</h2>
+<p>The mod has no recipe for the Engine, because the modpack sets the price. In the <strong>Arcvolt</strong> pack, the recipe starts by itself as soon as everything below is in place. It takes three minutes and costs:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Input</th><th scope="col">Amount</th><th scope="col">What that means</th></tr></thead>
+<tbody>
+<tr><td>Quantum Star</td><td>1</td><td>In the Input Bus</td></tr>
+<tr class="rotation"><td>Rotation</td><td>24,576 SU, the whole time</td><td>Three couplers at 256 RPM</td></tr>
+<tr class="source"><td>Source</td><td>20,000</td><td>Both Source Input Hatches full</td></tr>
+<tr class="mana"><td>Mana</td><td>200,000</td><td>Both Mana Input Hatches full</td></tr>
+<tr><td>Energy</td><td>61,440 EU/t</td><td>Two LuV Energy Hatches</td></tr>
+</tbody></table></div>
+<p>If the rotation stops, the recipe waits and keeps its progress. Near the end the light in the chamber turns red, so get ready to fight. The recipe also leaves Dark Ashes in the Output Bus.</p>
+
+<h2 id="boss">The boss</h2>
+<p>The boss appears on open ground about 14 blocks in front of the machine. It needs solid floor, no water, and room for its body. It comes only when somebody is within 48 blocks and the difficulty is above Peaceful. Until then it waits, also through a restart.</p>
+<ul>
+  <li>Each recipe calls one boss. The next recipe does not start, and spends nothing, until that boss is gone.</li>
+  <li>With the default settings, The Harbinger does not break or burn blocks, so your base is safe from it.</li>
+  <li>Walls do not hold it. After 10 seconds without seeing the nearest player within 48 blocks, it teleports to a few blocks from them.</li>
+  <li>If you break the controller after the recipe ends and before the boss appears, you get back the item it used, the Quantum Star in the Arcvolt pack. Source, mana and energy are lost.</li>
+</ul>
+
+<h2 id="rewards">Rewards</h2>
+<p>You get the rewards if you hit the boss at least once, even if you died or left before the end. You also get them if you are within 48 blocks of the boss when it dies and another player hit it. If you are dead or offline at that moment, they wait for you.</p>
+<ul>
+  <li><strong>Harbinger Trophy</strong>: one for each victory.</li>
+  <li><strong>Creative items</strong>: once per player, with the first trophy. These are the blocks from creative mode that never run out, such as endless energy and storage.</li>
+</ul>
+<div class='table '><table><thead><tr><th scope='col'>Mod</th><th scope='col'>Items</th></tr></thead><tbody><tr><td>GregTech</td><td>Creative Energy, Creative Chest, Creative Tank, Creative Data Access Hatch, Creative Computation Provider</td></tr><tr><td>Create</td><td>Creative Motor, Creative Crate, Creative Fluid Tank</td></tr><tr><td>Ars Nouveau</td><td>Creative Source Jar</td></tr><tr><td>Botania</td><td>The Everlasting Guilty Pool</td></tr><tr><td>Applied Energistics 2</td><td>Creative Energy Cell, Creative ME Item Cell, Creative ME Fluid Cell</td></tr></tbody></table></div>
+<p>Items from mods you do not have are skipped. You can <a href="config.html#engine">change the list</a>.</p>
+<p>A victory on Peaceful gives nothing, and hits from machines such as Create's Deployer do not count.</p>
+
+<h2 id="messages">What the screen says</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><td>Recipe done. The boss waits for someone within 48 blocks.</td><td>Come closer.</td></tr>
+<tr><td>Recipe done. The boss waits until the difficulty is above Peaceful.</td><td>Raise the difficulty.</td></tr>
+<tr><td>Recipe done, but there is no open ground in front of the Engine.</td><td>Clear a flat area in front of the controller, starting 14 blocks away.</td></tr>
+<tr><td>The boss was last seen at X, Y, Z. The next recipe waits until it is gone.</td><td>Go there and finish the fight.</td></tr>
+<tr><td>The boss "…" does not exist, so no recipe starts. Fix it in arcvolt_core-common.toml.</td><td>Install the mod that has the boss, or choose another one in the <a href="config.html#engine">config file</a>.</td></tr>
+</tbody></table></div>
+<figure><img src="img/front.webp" width="1024" height="234" alt="The front of the controller in three states: dark, bright and dim."><figcaption>The front of the controller: idle, running and waiting for something.</figcaption></figure>
+<footer>
+  <p>This wiki describes Arcvolt Core 0.6 for Minecraft 1.20.1 (Forge). Stuck, or found something wrong here? Ask on <a href="https://discord.gg/yPHehdCnrg">Discord</a>.</p>
+  <p>Arcvolt Core is free software under the LGPLv3, built on GregTech CEu Modern, Create, Ars Nouveau and Botania. It is not made or endorsed by their authors, by Mojang or by Microsoft.</p>
+</footer>
+</main>
+<script src="wiki.js" defer></script>
+</body>
+</html>

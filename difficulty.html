@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changes to the game | Arcvolt Core wiki</title>
+<meta name="description" content="What Arcvolt Core changes in monsters, bosses and deaths, and how to turn it off.">
+<meta property="og:title" content="Changes to the game | Arcvolt Core wiki">
+<meta property="og:description" content="What Arcvolt Core changes in monsters, bosses and deaths, and how to turn it off.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/difficulty.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/difficulty.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/difficulty.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/difficulty.html">
+<link rel="icon" href="img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-difficulty" data-words="{&quot;point&quot;: &quot;Point at a block to see its name.&quot;, &quot;layer&quot;: &quot;Layer {n}&quot;, &quot;floor&quot;: &quot;Layer {n}, the floor&quot;, &quot;roof&quot;: &quot;Layer {n}, the roof&quot;, &quot;copy&quot;: &quot;Copy&quot;, &quot;copied&quot;: &quot;Copied&quot;, &quot;press&quot;: &quot;Press Ctrl+C&quot;}">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>English</span><b class="hidden">Change language</b></summary>
+    <ul><li><a href='difficulty.html' data-language='en' lang='en' hreflang='en' aria-current=true>English</a></li><li><a href='pt/difficulty.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='es/difficulty.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='ru/difficulty.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Pages</summary>
+    <nav aria-label="Wiki pages"><ul><li><a href='index.html'><img src='img/arc_core.png' alt='' width='24' height='24'>Home</a></li><li><a href='inputs.html'><img src='img/arc_coupler.png' alt='' width='24' height='24'>Rotation, source and mana</a></li><li><a href='engine.html'><img src='img/arc_engine.png' alt='' width='24' height='24'>Convergence Engine</a></li><li><a href='difficulty.html' aria-current=page><img src='img/arc_boss.png' alt='' width='24' height='24'>Changes to the game</a><ul><li><a href='#monsters'>Monsters</a></li><li><a href='#bosses'>Bosses</a></li><li><a href='#team'>Playing in a group</a></li><li><a href='#wounds'>Losing hearts</a></li><li><a href='#off'>Turn it off</a></li></ul></li><li><a href='config.html'><img src='img/arc_gear.png' alt='' width='24' height='24'>Config file</a></li><li><a href='pack-makers.html'><img src='img/arc_fixed.png' alt='' width='24' height='24'>For pack makers</a></li><li><a href='troubleshooting.html'><img src='img/arc_bug.png' alt='' width='24' height='24'>Troubleshooting</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Changes to the game</h1>
+<p class="lead">The mod was made for a hardcore pack, so it also makes fights harder. Every number on this page is in the <a href="config.html">config file</a>.</p>
+
+<h2 id="monsters">Monsters</h2>
+<div class='table '><table><thead><tr><th scope='col'>Dimension</th><th scope='col'>Monster health</th><th scope='col'>Monster damage</th></tr></thead><tbody><tr><td>Twilight Forest</td><td>×1.25</td><td>×1.25</td></tr><tr><td>The Nether</td><td>×1.5</td><td>×1.5</td></tr><tr><td>The End</td><td>×2</td><td>×1.75</td></tr></tbody></table></div>
+<p>In the Overworld, monsters keep their normal health and damage. Bosses have their own table below and ignore this one.</p>
+<p>Every dimension, the Overworld too, has room for more monsters at once: the cap goes from 70 to 105.</p>
+<p>Health bars and tooltips still show the original number. The mod makes each hit on the monster count for less instead of raising its health.</p>
+
+<h2 id="bosses">Bosses</h2>
+<div class='table '><table><thead><tr><th scope='col'>Boss</th><th scope='col'>Final health</th><th scope='col'>Damage</th></tr></thead><tbody><tr><td>Naga</td><td>600</td><td>×1.5</td></tr><tr><td>Twilight Lich</td><td>600</td><td>×1.25</td></tr><tr><td>Hydra</td><td>1,080</td><td>unchanged</td></tr><tr><td>Ur-Ghast</td><td>1,000</td><td>×1.25</td></tr><tr><td>Snow Queen</td><td>1,000</td><td>×1.5</td></tr><tr><td>Minoshroom</td><td>150</td><td>×1.25</td></tr><tr><td>Knight Phantom (each)</td><td>44</td><td>×1.25</td></tr><tr><td>Alpha Yeti</td><td>250</td><td>×1.25</td></tr><tr><td>Wither</td><td>900</td><td>×2</td></tr><tr><td>Ender Dragon</td><td>600</td><td>×1.5</td></tr><tr><td>Guardian of Gaia</td><td>700</td><td>×0.9</td></tr><tr><td>The Harbinger</td><td>1,500</td><td>set by Cataclysm</td></tr></tbody></table></div>
+<p>The damage applies to hits on players, before armor. The health is the same on every difficulty. Healing shrinks in the same way, so a boss does not recover more than it should.</p>
+<p>The mod does not touch the other bosses from Cataclysm. That mod has its own file, <code>config/cataclysm-common.toml</code>, and the Arcvolt pack changes some numbers there, including the damage of The Harbinger.</p>
+
+<h2 id="team">Playing in a group</h2>
+<p>Each extra player within 48 blocks gives the boss half of its health again, up to four players:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Players nearby</th><th scope="col">Boss health</th></tr></thead>
+<tbody><tr><td>1</td><td>×1</td></tr><tr><td>2</td><td>×1.5</td></tr><tr><td>3</td><td>×2</td></tr><tr><td>4 or more</td><td>×2.5</td></tr></tbody>
+</table></div>
+<p>The Harbinger is the exception: its health is the same for any number of players.</p>
+
+<h2 id="wounds">Losing hearts</h2>
+<p>Each death takes one heart from your maximum, up to three. Hearts do not come back with time. Eat a <strong>Golden Apple</strong> or an Enchanted Golden Apple to get one back.</p>
+
+<h2 id="off">Turn it off</h2>
+<p>In <code>config/arcvolt_core-common.toml</code>:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">To get this back to normal</th><th scope="col">Set</th></tr></thead>
+<tbody>
+<tr><td>Hearts lost by dying</td><td><code>max_wounds = 0</code></td></tr>
+<tr><td>Number of monsters</td><td><code>monster_cap = 70</code></td></tr>
+<tr><td>Monsters in a dimension</td><td><code>health = 1.0</code> and <code>damage = 1.0</code> under that dimension</td></tr>
+<tr><td>A boss</td><td><code>damage = 1.0</code>, and in <code>health</code> the maximum health the game shows for it</td></tr>
+<tr><td>Extra health for groups</td><td><code>health_per_player = 0.0</code></td></tr>
+</tbody></table></div>
+<footer>
+  <p>This wiki describes Arcvolt Core 0.6 for Minecraft 1.20.1 (Forge). Stuck, or found something wrong here? Ask on <a href="https://discord.gg/yPHehdCnrg">Discord</a>.</p>
+  <p>Arcvolt Core is free software under the LGPLv3, built on GregTech CEu Modern, Create, Ars Nouveau and Botania. It is not made or endorsed by their authors, by Mojang or by Microsoft.</p>
+</footer>
+</main>
+<script src="wiki.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es" data-language="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archivo de configuración | Wiki de Arcvolt Core</title>
+<meta name="description" content="Todas las opciones de arcvolt_core-common.toml, con su valor por defecto y su rango.">
+<meta property="og:title" content="Archivo de configuración | Wiki de Arcvolt Core">
+<meta property="og:description" content="Todas las opciones de arcvolt_core-common.toml, con su valor por defecto y su rango.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/config.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/config.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/config.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/config.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-config" data-words="{&quot;point&quot;: &quot;Apunta a un bloque para ver su nombre.&quot;, &quot;layer&quot;: &quot;Capa {n}&quot;, &quot;floor&quot;: &quot;Capa {n}, el suelo&quot;, &quot;roof&quot;: &quot;Capa {n}, el techo&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Pulsa Ctrl+C&quot;}">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki del Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Español</span><b class="hidden">Cambiar idioma</b></summary>
+    <ul><li><a href='../config.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/config.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/config.html' data-language='es' lang='es' hreflang='es' aria-current=true>Español</a></li><li><a href='../ru/config.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas de la wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Inicio</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotación, Fuente y maná</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergencia</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Cambios en el juego</a></li><li><a href='config.html' aria-current=page><img src='../img/arc_gear.png' alt='' width='24' height='24'>Archivo de configuración</a><ul><li><a href='#general'>General</a></li><li><a href='#fighters'>Dimensiones y jefes</a></li><li><a href='#team'>Grupos</a></li><li><a href='#engine'>Motor de Convergencia</a></li></ul></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para creadores de packs</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solución de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Archivo de configuración</h1>
+<p class="lead">El juego escribe <code>config/arcvolt_core-common.toml</code> la primera vez que se ejecuta con el mod. Cierra el juego o el servidor, edita el archivo y vuelve a iniciarlo.</p>
+<p>En multijugador manda el archivo del servidor.</p>
+
+<h2 id="general">General</h2>
+<p>Estas dos están al principio del archivo, fuera de cualquier sección.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Opción</th><th scope="col">Por defecto</th><th scope="col">Rango</th><th scope="col">Qué hace</th></tr></thead>
+<tbody>
+<tr><td><code>monster_cap</code></td><td><code>105</code></td><td>1 a 1000</td><td>Cuántos monstruos intenta mantener el juego. Sin el mod son 70.</td></tr>
+<tr><td><code>max_wounds</code></td><td><code>3</code></td><td>0 a 9</td><td>Corazones que un jugador puede perder al morir. 0 lo desactiva, y los jugadores que habían perdido corazones los recuperan la próxima vez que entren.</td></tr>
+</tbody></table></div>
+
+<h2 id="fighters">Dimensiones y jefes</h2>
+<p>Cada dimensión y cada jefe tiene dos cifras. Los <a href="difficulty.html">valores por defecto están aquí</a>.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Opción</th><th scope="col">Bajo <code>[dimensions]</code></th><th scope="col">Bajo <code>[bosses]</code></th></tr></thead>
+<tbody>
+<tr><td><code>health</code></td><td>Cuántas veces más duros son los monstruos, de 0,1 a 100</td><td>La vida final del jefe, de 1 a 1 000 000</td></tr>
+<tr><td><code>damage</code></td><td colspan="2">Cuántas veces más fuerte golpean a los jugadores, de 0 a 100</td></tr>
+</tbody></table></div>
+<p>Puedes cambiar las entradas del archivo, pero no añadir otras nuevas: el juego borra los nombres que el mod no conoce.</p>
+
+<h2 id="team">Grupos</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Opción en <code>[team]</code></th><th scope="col">Por defecto</th><th scope="col">Rango</th><th scope="col">Qué hace</th></tr></thead>
+<tbody>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>0 a 256</td><td>A cuántos bloques de distancia debe estar un jugador para contar.</td></tr>
+<tr><td><code>limit</code></td><td><code>4</code></td><td>1 a 100</td><td>Los jugadores por encima de este número no suman nada.</td></tr>
+<tr><td><code>health_per_player</code></td><td><code>0.5</code></td><td>0 a 10</td><td>Parte de la vida del jefe que añade cada jugador extra. Los jefes de Cataclysm, como El Heraldo, la ignoran.</td></tr>
+</tbody></table></div>
+
+<h2 id="engine">Motor de Convergencia</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Opción en <code>[convergence]</code></th><th scope="col">Por defecto</th><th scope="col">Rango</th><th scope="col">Qué hace</th></tr></thead>
+<tbody>
+<tr><td><code>boss</code></td><td colspan="2"><code>"cataclysm:the_harbinger"</code></td><td>La entidad que invoca el Motor. Si no existe, no empieza ninguna receta.</td></tr>
+<tr><td><code>distance</code></td><td><code>14</code></td><td>4 a 48</td><td>A qué distancia delante del controlador empieza el juego a buscar un sitio. Si ahí no hay espacio, el jefe aparece hasta 12 bloques más lejos, o hasta 8 a un lado.</td></tr>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>8 a 256</td><td>A cuántos bloques debe estar un jugador para que venga el jefe. Cuando muere, los jugadores a esa distancia comparten la victoria con los que lo golpearon.</td></tr>
+<tr><td><code>stuck_seconds</code></td><td><code>10</code></td><td>1 a 600</td><td>Segundos sin ver al jugador más cercano antes de que el jefe se teletransporte.</td></tr>
+<tr><td><code>rewards</code></td><td colspan="2"><a href="engine.html#rewards">13 objetos creativos</a></td><td>Objetos que cada jugador recibe una vez, con el primer trofeo, escritos como <code>"gtceu:creative_energy"</code>, en minúsculas. Una lista vacía da solo el trofeo. Los jugadores que ya recibieron sus objetos no reciben los nuevos.</td></tr>
+<tr><td><code>no_griefing</code></td><td colspan="2">El Heraldo y su láser de muerte</td><td>Entidades a las que el juego no deja romper ni quemar bloques. Los láseres de El Heraldo también dependen del ajuste de abajo.</td></tr>
+</tbody></table></div>
+<p>Los láseres de El Heraldo siguen <code>no_griefing</code> solo mientras <code>ignore_mobgriefing</code> sea <code>false</code> para El Heraldo en <code>config/cataclysm-common.toml</code>. Su daño también está en ese archivo.</p>
+<p>Para usar otro jefe, escribe el nombre de su entidad. Añádelo también a <code>no_griefing</code>, junto con lo que dispare, o podría romper tu base:</p>
+<figure class="code"><figcaption>config/arcvolt_core-common.toml</figcaption><pre tabindex="0"><code>[convergence]
+	boss = "minecraft:wither"
+	no_griefing = ["minecraft:wither", "minecraft:wither_skull"]</code></pre></figure>
+<footer>
+  <p>Esta wiki describe Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). ¿Estás atascado o has visto algún error? Pregunta en <a href="https://discord.gg/yPHehdCnrg">Discord</a>, donde se habla en inglés y en portugués.</p>
+  <p>Arcvolt Core es software libre bajo la LGPLv3, creado sobre GregTech CEu Modern, Create, Ars Nouveau y Botania. No lo hacen ni lo respaldan sus autores, Mojang ni Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

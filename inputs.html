@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotation, source and mana | Arcvolt Core wiki</title>
+<meta name="description" content="How to connect Create shafts, Source Jars and Mana Spreaders to a GregTech multiblock.">
+<meta property="og:title" content="Rotation, source and mana | Arcvolt Core wiki">
+<meta property="og:description" content="How to connect Create shafts, Source Jars and Mana Spreaders to a GregTech multiblock.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/inputs.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/inputs.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/inputs.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/inputs.html">
+<link rel="icon" href="img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-inputs" data-words="{&quot;point&quot;: &quot;Point at a block to see its name.&quot;, &quot;layer&quot;: &quot;Layer {n}&quot;, &quot;floor&quot;: &quot;Layer {n}, the floor&quot;, &quot;roof&quot;: &quot;Layer {n}, the roof&quot;, &quot;copy&quot;: &quot;Copy&quot;, &quot;copied&quot;: &quot;Copied&quot;, &quot;press&quot;: &quot;Press Ctrl+C&quot;}">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>English</span><b class="hidden">Change language</b></summary>
+    <ul><li><a href='inputs.html' data-language='en' lang='en' hreflang='en' aria-current=true>English</a></li><li><a href='pt/inputs.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='es/inputs.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='ru/inputs.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Pages</summary>
+    <nav aria-label="Wiki pages"><ul><li><a href='index.html'><img src='img/arc_core.png' alt='' width='24' height='24'>Home</a></li><li><a href='inputs.html' aria-current=page><img src='img/arc_coupler.png' alt='' width='24' height='24'>Rotation, source and mana</a><ul><li><a href='#rotation'>Rotation</a></li><li><a href='#source'>Source</a></li><li><a href='#mana'>Mana</a></li><li><a href='#lights'>Reading the lights</a></li><li><a href='#machines'>Machines that accept them</a></li><li><a href='#crafting'>Crafting</a></li></ul></li><li><a href='engine.html'><img src='img/arc_engine.png' alt='' width='24' height='24'>Convergence Engine</a></li><li><a href='difficulty.html'><img src='img/arc_boss.png' alt='' width='24' height='24'>Changes to the game</a></li><li><a href='config.html'><img src='img/arc_gear.png' alt='' width='24' height='24'>Config file</a></li><li><a href='pack-makers.html'><img src='img/arc_fixed.png' alt='' width='24' height='24'>For pack makers</a></li><li><a href='troubleshooting.html'><img src='img/arc_bug.png' alt='' width='24' height='24'>Troubleshooting</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Rotation, source and mana</h1>
+<p class="lead">Each one enters a multiblock through its own hatch. The hatch takes the place of a casing block in the wall, with its front facing out.</p>
+
+<h2 id="rotation">Rotation</h2>
+<figure class="path rotation"><img src="img/path-rotation.png" width="768" height="288" alt="From left to right: a turning shaft with a cogwheel, a Kinetic Coupler, a Kinetic Input Hatch in the machine wall."></figure>
+<ol class="steps">
+  <li>Put a <strong>Kinetic Input Hatch</strong> in the wall of the machine.</li>
+  <li>Sneak and click the front of the hatch with a <strong>Kinetic Coupler</strong>. The coupler turns by itself so that its back touches the hatch.</li>
+  <li>Bring a turning shaft or cogwheel to the open end of the coupler. Only that end connects.</li>
+</ol>
+<p>The coupler delivers <strong>32 SU for each RPM</strong>, and puts the same amount of stress on your Create network. The direction of the turn does not matter.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Speed</th><th scope="col">One coupler delivers</th></tr></thead>
+<tbody><tr><td>32 RPM</td><td>1,024 SU</td></tr><tr><td>64 RPM</td><td>2,048 SU</td></tr><tr><td>128 RPM</td><td>4,096 SU</td></tr><tr><td>256 RPM</td><td>8,192 SU</td></tr></tbody>
+</table></div>
+<ul>
+  <li>Rotation is not stored. The recipe needs all of it for as long as it runs, and waits when the shaft stops.</li>
+  <li>An overstressed network delivers nothing.</li>
+  <li>When a machine takes more than one Kinetic Input Hatch, their SU add up.</li>
+  <li>Two multiblocks cannot share one Kinetic Input Hatch.</li>
+</ul>
+<figure><img src="img/couplers.webp" width="1250" height="600" alt="Three Kinetic Couplers in the game. On the left their vents glow orange, on the right they are dark."><figcaption>The vents glow while the shaft turns. Dark vents mean no rotation.</figcaption></figure>
+
+<h2 id="source">Source</h2>
+<figure class="path source"><img src="img/path-source.png" width="768" height="288" alt="A Source Jar right in front of a Source Input Hatch in the machine wall."></figure>
+<ol class="steps">
+  <li>Put a <strong>Source Input Hatch</strong> in the wall of the machine.</li>
+  <li>Sneak and place a <strong>Source Jar</strong> right against its front. A <strong>Source Relay</strong> linked to a jar works too, when the jar is somewhere else.</li>
+</ol>
+<p>The hatch holds <strong>10,000 source</strong>, the same as a jar. Twice a second it takes as much as fits from the block in front of it. The recipe takes its source once, when it starts.</p>
+
+<h2 id="mana">Mana</h2>
+<figure class="path mana"><img src="img/path-mana.png" width="768" height="288" alt="A Mana Spreader on the left shoots bursts of mana at a Mana Input Hatch in the machine wall."></figure>
+<ol class="steps">
+  <li>Put a <strong>Mana Input Hatch</strong> in the wall of the machine.</li>
+  <li>Point a <strong>Mana Spreader</strong> at it with the Wand of the Forest. Sneak and right-click the air until the wand is in Bind Mode. Then sneak and right-click the spreader, and sneak and right-click the hatch.</li>
+</ol>
+<p>The burst can hit any side of the hatch. It holds <strong>100,000 mana</strong>, a tenth of a Mana Pool. A single plain spreader fills it slowly, so use a few of them, or better ones. The recipe takes its mana once, when it starts.</p>
+
+<h2 id="lights">Reading the lights</h2>
+<figure><img src="img/hatches.webp" width="1248" height="736" alt="A row of Mana Input Hatches and a row of Source Input Hatches, from full on the left to empty on the right."><figcaption>From full to empty. A jar in front of the hatch hides the crystal, so the points around the ring light up too.</figcaption></figure>
+<div class="table"><table>
+<thead><tr><th scope="col">Light</th><th scope="col">The hatch is</th></tr></thead>
+<tbody><tr><td>Dark</td><td>Empty</td></tr><tr><td>Bottom third</td><td>Less than half full</td></tr><tr><td>Two thirds</td><td>Half full or more</td></tr><tr><td>All of it</td><td>Full</td></tr></tbody>
+</table></div>
+<p>For the exact number, open the hatch or the controller. An empty hatch shows in red.</p>
+
+<h2 id="machines">Machines that accept them</h2>
+<ul>
+  <li><strong>Vacuum Freezer</strong>: one Kinetic Input Hatch, in place of a Frost Proof Aluminium Machine Casing. The freezer works without it. Only recipes with a rotation line in EMI or JEI need the hatch, and that line says how many SU. In the Arcvolt pack, Liquid Helium needs 4,096 SU: one coupler at 128 RPM.</li>
+  <li><strong><a href="engine.html">Convergence Engine</a></strong>: all three at once.</li>
+</ul>
+<p>With this mod the Vacuum Freezer also keeps its progress while it waits for something.</p>
+<p>Other GregTech multiblocks do not accept these hatches. A modpack can add <a href="pack-makers.html#machine">its own machines</a> that do.</p>
+
+<h2 id="crafting">Crafting</h2>
+<p>A modpack can change these recipes. When in doubt, trust EMI or JEI in your game.</p>
+<div class="recipes">
+  <section><h3>Kinetic Coupler</h3><ol class='grid3' aria-label='Crafting grid, left to right and top to bottom'><li class='empty' aria-hidden='true'></li><li>Shaft</li><li class='empty' aria-hidden='true'></li><li>Steel Plate</li><li>Andesite Casing</li><li>Steel Plate</li><li class='empty' aria-hidden='true'></li><li>Steel Plate</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Kinetic Input Hatch</h3><ol class='grid3' aria-label='Crafting grid, left to right and top to bottom'><li class='empty' aria-hidden='true'></li><li>Shaft</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Shaft</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Source Input Hatch</h3><ol class='grid3' aria-label='Crafting grid, left to right and top to bottom'><li class='empty' aria-hidden='true'></li><li>Source Gem</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Source Gem</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Mana Input Hatch</h3><ol class='grid3' aria-label='Crafting grid, left to right and top to bottom'><li class='empty' aria-hidden='true'></li><li>Mana Pearl</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Mana Pearl</li><li class='empty' aria-hidden='true'></li></ol></section>
+</div>
+<footer>
+  <p>This wiki describes Arcvolt Core 0.6 for Minecraft 1.20.1 (Forge). Stuck, or found something wrong here? Ask on <a href="https://discord.gg/yPHehdCnrg">Discord</a>.</p>
+  <p>Arcvolt Core is free software under the LGPLv3, built on GregTech CEu Modern, Create, Ars Nouveau and Botania. It is not made or endorsed by their authors, by Mojang or by Microsoft.</p>
+</footer>
+</main>
+<script src="wiki.js" defer></script>
+</body>
+</html>

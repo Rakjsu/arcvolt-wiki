@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Файл настроек | Вики Arcvolt Core</title>
+<meta name="description" content="Все параметры arcvolt_core-common.toml: значения по умолчанию и допустимые границы.">
+<meta property="og:title" content="Файл настроек | Вики Arcvolt Core">
+<meta property="og:description" content="Все параметры arcvolt_core-common.toml: значения по умолчанию и допустимые границы.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/config.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/config.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/config.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/config.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-config" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../config.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/config.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/config.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/config.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a></li><li><a href='config.html' aria-current=page><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a><ul><li><a href='#general'>Общие</a></li><li><a href='#fighters'>Измерения и боссы</a></li><li><a href='#team'>Группы</a></li><li><a href='#engine'>Двигатель конвергенции</a></li></ul></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Файл настроек</h1>
+<p class="lead">Игра создает <code>config/arcvolt_core-common.toml</code> при первом запуске с модом. Закройте игру или сервер, измените файл и запустите снова.</p>
+<p>В мультиплеере главным считается файл на сервере.</p>
+
+<h2 id="general">Общие</h2>
+<p>Эти два параметра стоят в начале файла, вне всех разделов.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Параметр</th><th scope="col">По умолчанию</th><th scope="col">Границы</th><th scope="col">Что делает</th></tr></thead>
+<tbody>
+<tr><td><code>monster_cap</code></td><td><code>105</code></td><td>от 1 до 1000</td><td>Сколько монстров игра старается держать рядом. Без мода это число равно 70.</td></tr>
+<tr><td><code>max_wounds</code></td><td><code>3</code></td><td>от 0 до 9</td><td>Сколько сердец игрок может потерять при смерти. Значение 0 отключает это, и игроки, потерявшие сердца, получают их обратно при следующем входе.</td></tr>
+</tbody></table></div>
+
+<h2 id="fighters">Измерения и боссы</h2>
+<p>У каждого измерения и каждого босса по два числа. <a href="difficulty.html">Значения по умолчанию здесь</a>.</p>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Параметр</th><th scope="col">В разделе <code>[dimensions]</code></th><th scope="col">В разделе <code>[bosses]</code></th></tr></thead>
+<tbody>
+<tr><td><code>health</code></td><td>Во сколько раз монстры крепче, от 0,1 до 100</td><td>Итоговое здоровье босса, от 1 до 1 000 000</td></tr>
+<tr><td><code>damage</code></td><td colspan="2">Во сколько раз сильнее они бьют игроков, от 0 до 100</td></tr>
+</tbody></table></div>
+<p>Менять можно только существующие записи, добавлять новые нельзя: игра удаляет названия, которых мод не знает.</p>
+
+<h2 id="team">Группы</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Параметр в <code>[team]</code></th><th scope="col">По умолчанию</th><th scope="col">Границы</th><th scope="col">Что делает</th></tr></thead>
+<tbody>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>от 0 до 256</td><td>Как близко, в блоках, игрок должен быть, чтобы его учли.</td></tr>
+<tr><td><code>limit</code></td><td><code>4</code></td><td>от 1 до 100</td><td>Игроки сверх этого числа ничего не добавляют.</td></tr>
+<tr><td><code>health_per_player</code></td><td><code>0.5</code></td><td>от 0 до 10</td><td>Какую долю здоровья босса добавляет каждый лишний игрок. Боссы Cataclysm, например Предвестник, это значение игнорируют.</td></tr>
+</tbody></table></div>
+
+<h2 id="engine">Двигатель конвергенции</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Параметр в <code>[convergence]</code></th><th scope="col">По умолчанию</th><th scope="col">Границы</th><th scope="col">Что делает</th></tr></thead>
+<tbody>
+<tr><td><code>boss</code></td><td colspan="2"><code>"cataclysm:the_harbinger"</code></td><td>Существо, которое призывает Двигатель. Если такого существа нет, ни один рецепт не запустится.</td></tr>
+<tr><td><code>distance</code></td><td><code>14</code></td><td>от 4 до 48</td><td>На каком расстоянии перед контроллером игра начинает искать место. Если там нет места, босс появляется еще до 12 блоков дальше или до 8 блоков в стороне.</td></tr>
+<tr><td><code>radius</code></td><td><code>48</code></td><td>от 8 до 256</td><td>Как близко должен быть игрок, чтобы босс пришел. Когда босс погибает, игроки на таком расстоянии делят победу с теми, кто его бил.</td></tr>
+<tr><td><code>stuck_seconds</code></td><td><code>10</code></td><td>от 1 до 600</td><td>Сколько секунд босс может не видеть ближайшего игрока, прежде чем телепортируется.</td></tr>
+<tr><td><code>rewards</code></td><td colspan="2"><a href="engine.html#rewards">13 творческих предметов</a></td><td>Предметы, которые каждый игрок получает один раз, вместе с первым трофеем, записанные так: <code>"gtceu:creative_energy"</code>, строчными буквами. Пустой список дает только трофей. Игроки, уже получившие предметы, новых не получат.</td></tr>
+<tr><td><code>no_griefing</code></td><td colspan="2">Предвестник и его лазер смерти</td><td>Существа, которым игра не дает ломать и поджигать блоки. Лазеры Предвестника зависят еще и от настройки ниже.</td></tr>
+</tbody></table></div>
+<p>Лазеры Предвестника подчиняются <code>no_griefing</code> только пока <code>ignore_mobgriefing</code> равно <code>false</code> для Предвестника в <code>config/cataclysm-common.toml</code>. Его урон тоже указан в этом файле.</p>
+<p>Чтобы использовать другого босса, укажите идентификатор этого существа. Добавьте его и в <code>no_griefing</code>, вместе со всем, чем он стреляет, иначе он может разрушить вашу базу:</p>
+<figure class="code"><figcaption>config/arcvolt_core-common.toml</figcaption><pre tabindex="0"><code>[convergence]
+	boss = "minecraft:wither"
+	no_griefing = ["minecraft:wither", "minecraft:wither_skull"]</code></pre></figure>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

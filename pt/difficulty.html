@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR" data-language="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mudanças no jogo | Wiki do Arcvolt Core</title>
+<meta name="description" content="O que o Arcvolt Core muda em monstros, chefes e mortes, e como desligar.">
+<meta property="og:title" content="Mudanças no jogo | Wiki do Arcvolt Core">
+<meta property="og:description" content="O que o Arcvolt Core muda em monstros, chefes e mortes, e como desligar.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/difficulty.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/difficulty.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/difficulty.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/difficulty.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-difficulty" data-words="{&quot;point&quot;: &quot;Aponte para um bloco para ver o nome dele.&quot;, &quot;layer&quot;: &quot;Camada {n}&quot;, &quot;floor&quot;: &quot;Camada {n}, o chão&quot;, &quot;roof&quot;: &quot;Camada {n}, o teto&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Aperte Ctrl+C&quot;}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki do Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Português</span><b class="hidden">Mudar o idioma</b></summary>
+    <ul><li><a href='../difficulty.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/difficulty.html' data-language='pt' lang='pt-BR' hreflang='pt-BR' aria-current=true>Português</a></li><li><a href='../es/difficulty.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/difficulty.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas da wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Início</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotação, Source e mana</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergência</a></li><li><a href='difficulty.html' aria-current=page><img src='../img/arc_boss.png' alt='' width='24' height='24'>Mudanças no jogo</a><ul><li><a href='#monsters'>Monstros</a></li><li><a href='#bosses'>Chefes</a></li><li><a href='#team'>Jogando em grupo</a></li><li><a href='#wounds'>Perdendo corações</a></li><li><a href='#off'>Como desligar</a></li></ul></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Arquivo de configuração</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para quem faz modpacks</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solução de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Mudanças no jogo</h1>
+<p class="lead">O mod nasceu para um pack hardcore, por isso ele também deixa as lutas mais difíceis. Todo número desta página está no <a href="config.html">arquivo de configuração</a>.</p>
+
+<h2 id="monsters">Monstros</h2>
+<div class='table '><table><thead><tr><th scope='col'>Dimensão</th><th scope='col'>Vida dos monstros</th><th scope='col'>Dano dos monstros</th></tr></thead><tbody><tr><td>Twilight Forest</td><td>×1,25</td><td>×1,25</td></tr><tr><td>Nether</td><td>×1,5</td><td>×1,5</td></tr><tr><td>O End</td><td>×2</td><td>×1,75</td></tr></tbody></table></div>
+<p>Na Superfície, os monstros mantêm a vida e o dano normais. Os chefes têm a própria tabela mais abaixo e ignoram esta.</p>
+<p>Todas as dimensões, a Superfície também, comportam mais monstros ao mesmo tempo: o limite sobe de 70 para 105.</p>
+<p>As barras de vida e as dicas dos itens continuam mostrando o número original. O mod faz cada golpe no monstro valer menos, em vez de aumentar a vida dele.</p>
+
+<h2 id="bosses">Chefes</h2>
+<div class='table '><table><thead><tr><th scope='col'>Chefe</th><th scope='col'>Vida final</th><th scope='col'>Dano</th></tr></thead><tbody><tr><td>Naga</td><td>600</td><td>×1,5</td></tr><tr><td>Lich</td><td>600</td><td>×1,25</td></tr><tr><td>Hidra</td><td>1.080</td><td>sem mudança</td></tr><tr><td>Ur-Ghast</td><td>1.000</td><td>×1,25</td></tr><tr><td>Rainha da Neve</td><td>1.000</td><td>×1,5</td></tr><tr><td>Minogumelo</td><td>150</td><td>×1,25</td></tr><tr><td>Cavaleiro Spectral (cada um)</td><td>44</td><td>×1,25</td></tr><tr><td>Iéti Alfa</td><td>250</td><td>×1,25</td></tr><tr><td>Wither</td><td>900</td><td>×2</td></tr><tr><td>Dragão de Ender</td><td>600</td><td>×1,5</td></tr><tr><td>Guardião de Gaia</td><td>700</td><td>×0,9</td></tr><tr><td>Harbinger</td><td>1.500</td><td>definido pelo Cataclysm</td></tr></tbody></table></div>
+<p>O dano vale para golpes em jogadores, antes da armadura. A vida é a mesma em qualquer dificuldade. A cura diminui na mesma proporção, para o chefe não se recuperar mais do que deveria.</p>
+<p>O mod não mexe nos outros chefes do Cataclysm. Esse mod tem um arquivo próprio, <code>config/cataclysm-common.toml</code>, e o pack Arcvolt muda alguns números lá, inclusive o dano do Harbinger.</p>
+
+<h2 id="team">Jogando em grupo</h2>
+<p>Cada jogador extra a até 48 blocos dá ao chefe metade da vida a mais, até quatro jogadores:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Jogadores por perto</th><th scope="col">Vida do chefe</th></tr></thead>
+<tbody><tr><td>1</td><td>×1</td></tr><tr><td>2</td><td>×1,5</td></tr><tr><td>3</td><td>×2</td></tr><tr><td>4 ou mais</td><td>×2,5</td></tr></tbody>
+</table></div>
+<p>O Harbinger é a exceção: a vida dele é a mesma para qualquer número de jogadores.</p>
+
+<h2 id="wounds">Perdendo corações</h2>
+<p>Cada morte tira um coração da sua vida máxima, até três. Os corações não voltam com o tempo. Coma uma <strong>Maçã Dourada</strong> ou uma Maçã Dourada Encantada para recuperar um.</p>
+
+<h2 id="off">Como desligar</h2>
+<p>Em <code>config/arcvolt_core-common.toml</code>:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Para voltar ao normal</th><th scope="col">Use</th></tr></thead>
+<tbody>
+<tr><td>Corações perdidos ao morrer</td><td><code>max_wounds = 0</code></td></tr>
+<tr><td>Quantidade de monstros</td><td><code>monster_cap = 70</code></td></tr>
+<tr><td>Monstros de uma dimensão</td><td><code>health = 1.0</code> e <code>damage = 1.0</code> na seção dessa dimensão</td></tr>
+<tr><td>Um chefe</td><td><code>damage = 1.0</code>, e em <code>health</code> a vida máxima que o jogo mostra para ele</td></tr>
+<tr><td>Vida extra para grupos</td><td><code>health_per_player = 0.0</code></td></tr>
+</tbody></table></div>
+<footer>
+  <p>Esta wiki descreve o Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). Travou em algo ou achou um erro aqui? Pergunte no <a href="https://discord.gg/yPHehdCnrg">Discord</a>, onde se fala inglês e português.</p>
+  <p>O Arcvolt Core é software livre sob a LGPLv3, feito sobre GregTech CEu Modern, Create, Ars Nouveau e Botania. Ele não é feito nem aprovado pelos autores desses mods, pela Mojang ou pela Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

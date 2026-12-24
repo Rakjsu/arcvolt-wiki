@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR" data-language="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotação, Source e mana | Wiki do Arcvolt Core</title>
+<meta name="description" content="Como ligar eixos do Create, Jarros de Source e Dispersores de Mana a um multibloco do GregTech.">
+<meta property="og:title" content="Rotação, Source e mana | Wiki do Arcvolt Core">
+<meta property="og:description" content="Como ligar eixos do Create, Jarros de Source e Dispersores de Mana a um multibloco do GregTech.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/inputs.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/inputs.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/inputs.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/inputs.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-inputs" data-words="{&quot;point&quot;: &quot;Aponte para um bloco para ver o nome dele.&quot;, &quot;layer&quot;: &quot;Camada {n}&quot;, &quot;floor&quot;: &quot;Camada {n}, o chão&quot;, &quot;roof&quot;: &quot;Camada {n}, o teto&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Aperte Ctrl+C&quot;}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki do Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Português</span><b class="hidden">Mudar o idioma</b></summary>
+    <ul><li><a href='../inputs.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/inputs.html' data-language='pt' lang='pt-BR' hreflang='pt-BR' aria-current=true>Português</a></li><li><a href='../es/inputs.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/inputs.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas da wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Início</a></li><li><a href='inputs.html' aria-current=page><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotação, Source e mana</a><ul><li><a href='#rotation'>Rotação</a></li><li><a href='#source'>Source</a></li><li><a href='#mana'>Mana</a></li><li><a href='#lights'>Como ler as luzes</a></li><li><a href='#machines'>Máquinas que aceitam as entradas</a></li><li><a href='#crafting'>Criação</a></li></ul></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergência</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Mudanças no jogo</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Arquivo de configuração</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para quem faz modpacks</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solução de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Rotação, Source e mana</h1>
+<p class="lead">Cada um entra no multibloco por uma entrada própria. A entrada ocupa o lugar de um bloco de revestimento na parede, com a frente virada para fora.</p>
+
+<h2 id="rotation">Rotação</h2>
+<figure class="path rotation"><img src="../img/path-rotation.png" width="768" height="288" alt="Da esquerda para a direita: um eixo girando com uma engrenagem, um Acoplador Cinético e uma Entrada de Rotação na parede da máquina."></figure>
+<ol class="steps">
+  <li>Ponha uma <strong>Entrada de Rotação (Kinetic Input Hatch)</strong> na parede da máquina.</li>
+  <li>Agache e clique na frente da entrada com um <strong>Acoplador Cinético (Kinetic Coupler)</strong>. O acoplador gira sozinho para encostar a traseira dele na entrada.</li>
+  <li>Leve um eixo ou uma engrenagem girando até a ponta aberta do acoplador. Só essa ponta se conecta.</li>
+</ol>
+<p>O acoplador entrega <strong>32 SU para cada RPM</strong> e coloca a mesma carga de estresse na sua rede do Create. O sentido do giro não importa.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Velocidade</th><th scope="col">Um acoplador entrega</th></tr></thead>
+<tbody><tr><td>32 RPM</td><td>1.024 SU</td></tr><tr><td>64 RPM</td><td>2.048 SU</td></tr><tr><td>128 RPM</td><td>4.096 SU</td></tr><tr><td>256 RPM</td><td>8.192 SU</td></tr></tbody>
+</table></div>
+<ul>
+  <li>A rotação não fica guardada. A receita precisa dela inteira enquanto roda, e espera quando o eixo para.</li>
+  <li>Uma rede sobrecarregada não entrega nada.</li>
+  <li>Quando a máquina aceita mais de uma Entrada de Rotação, os SU delas se somam.</li>
+  <li>Dois multiblocos não podem dividir a mesma Entrada de Rotação.</li>
+</ul>
+<figure><img src="../img/couplers.webp" width="1250" height="600" alt="Três Acopladores Cinéticos no jogo. À esquerda, as aberturas brilham em laranja. À direita, estão apagadas."><figcaption>As aberturas brilham enquanto o eixo gira. Abertura apagada quer dizer que não chega rotação.</figcaption></figure>
+
+<h2 id="source">Source</h2>
+<figure class="path source"><img src="../img/path-source.png" width="768" height="288" alt="Um Jarro de Source bem na frente de uma Entrada de Source na parede da máquina."></figure>
+<ol class="steps">
+  <li>Ponha uma <strong>Entrada de Source (Source Input Hatch)</strong> na parede da máquina.</li>
+  <li>Agache e coloque um <strong>Jarro de Source</strong> encostado na frente dela. Um <strong>Relé de Source</strong> ligado a um jarro também serve, quando o jarro está em outro lugar.</li>
+</ol>
+<p>A entrada guarda <strong>10.000 de Source</strong>, o mesmo que um jarro. Duas vezes por segundo, ela puxa do bloco da frente o tanto que couber. A receita gasta o Source uma vez só, quando começa.</p>
+
+<h2 id="mana">Mana</h2>
+<figure class="path mana"><img src="../img/path-mana.png" width="768" height="288" alt="Um Dispersor de Mana à esquerda lança rajadas de mana numa Entrada de Mana na parede da máquina."></figure>
+<ol class="steps">
+  <li>Ponha uma <strong>Entrada de Mana (Mana Input Hatch)</strong> na parede da máquina.</li>
+  <li>Aponte um <strong>Dispersor de Mana</strong> para ela com a Varinha da Floresta. Agache e clique com o botão direito no ar até a varinha entrar no Modo de associação. Depois agache e clique com o botão direito no dispersor, e agache e clique com o botão direito na entrada.</li>
+</ol>
+<p>A rajada pode acertar qualquer lado da entrada. Ela guarda <strong>100.000 de mana</strong>, um décimo de um Poço de Mana. Um dispersor simples sozinho enche devagar, então use alguns, ou dispersores melhores. A receita gasta a mana uma vez só, quando começa.</p>
+
+<h2 id="lights">Como ler as luzes</h2>
+<figure><img src="../img/hatches.webp" width="1248" height="736" alt="Uma fileira de Entradas de Mana e uma fileira de Entradas de Source, da cheia à esquerda até a vazia à direita."><figcaption>Da cheia para a vazia. Um jarro na frente da entrada esconde o cristal, por isso os pontos em volta do anel também acendem.</figcaption></figure>
+<div class="table"><table>
+<thead><tr><th scope="col">Luz</th><th scope="col">A entrada está</th></tr></thead>
+<tbody><tr><td>Apagada</td><td>Vazia</td></tr><tr><td>Terço de baixo</td><td>Com menos da metade</td></tr><tr><td>Dois terços</td><td>Com metade ou mais</td></tr><tr><td>Tudo aceso</td><td>Cheia</td></tr></tbody>
+</table></div>
+<p>Para ver o número exato, abra a entrada ou o controlador. Uma entrada vazia aparece em vermelho.</p>
+
+<h2 id="machines">Máquinas que aceitam as entradas</h2>
+<ul>
+  <li><strong>Vacuum Freezer</strong> (multibloco do GregTech que resfria materiais): uma Entrada de Rotação, no lugar de um Frost Proof Aluminium Machine Casing. O freezer funciona sem ela. Só as receitas com uma linha de rotação no EMI ou no JEI precisam da entrada, e essa linha diz quantos SU. No pack Arcvolt, o Liquid Helium pede 4.096 SU: um acoplador a 128 RPM.</li>
+  <li><strong><a href="engine.html">Motor de Convergência (Convergence Engine)</a></strong>: os três ao mesmo tempo.</li>
+</ul>
+<p>Com este mod, o Vacuum Freezer também mantém o progresso enquanto espera por algo.</p>
+<p>Os outros multiblocos do GregTech não aceitam essas entradas. Um modpack pode adicionar <a href="pack-makers.html#machine">máquinas próprias</a> que aceitam.</p>
+
+<h2 id="crafting">Criação</h2>
+<p>Um modpack pode mudar essas receitas. Na dúvida, confie no EMI ou no JEI do seu jogo.</p>
+<div class="recipes">
+  <section><h3>Acoplador Cinético</h3><ol class='grid3' aria-label='Grade de criação, da esquerda para a direita e de cima para baixo'><li class='empty' aria-hidden='true'></li><li>Eixo</li><li class='empty' aria-hidden='true'></li><li>Steel Plate</li><li>Revestimento de Andesito</li><li>Steel Plate</li><li class='empty' aria-hidden='true'></li><li>Steel Plate</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Entrada de Rotação</h3><ol class='grid3' aria-label='Grade de criação, da esquerda para a direita e de cima para baixo'><li class='empty' aria-hidden='true'></li><li>Eixo</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Eixo</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Entrada de Source</h3><ol class='grid3' aria-label='Grade de criação, da esquerda para a direita e de cima para baixo'><li class='empty' aria-hidden='true'></li><li>Gema de Source</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Gema de Source</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Entrada de Mana</h3><ol class='grid3' aria-label='Grade de criação, da esquerda para a direita e de cima para baixo'><li class='empty' aria-hidden='true'></li><li>Pérola de Mana</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>LV Machine Hull</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Pérola de Mana</li><li class='empty' aria-hidden='true'></li></ol></section>
+</div>
+<footer>
+  <p>Esta wiki descreve o Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). Travou em algo ou achou um erro aqui? Pergunte no <a href="https://discord.gg/yPHehdCnrg">Discord</a>, onde se fala inglês e português.</p>
+  <p>O Arcvolt Core é software livre sob a LGPLv3, feito sobre GregTech CEu Modern, Create, Ars Nouveau e Botania. Ele não é feito nem aprovado pelos autores desses mods, pela Mojang ou pela Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

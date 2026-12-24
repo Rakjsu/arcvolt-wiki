@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная | Вики Arcvolt Core</title>
+<meta name="description" content="Как использовать вращение Create, Исток Ars Nouveau и ману Botania в мультиблоках GregTech.">
+<meta property="og:title" content="Главная | Вики Arcvolt Core">
+<meta property="og:description" content="Как использовать вращение Create, Исток Ars Nouveau и ману Botania в мультиблоках GregTech.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/index.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/index.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/index.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/index.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-index" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../index.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/index.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/index.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/index.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html' aria-current=page><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a><ul><li><a href='#bring-it-in'>Как подвести ресурсы к машине</a></li><li><a href='#start'>С чего начать</a></li><li><a href='#requirements'>Что нужно</a></li></ul></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<section class="hero">
+  <canvas id="core" width="256" height="128" aria-hidden="true"></canvas>
+  <div>
+    <h1>Arcvolt Core</h1>
+    <p>Вращение Create, Исток Ars Nouveau и мана Botania становятся ресурсами для мультиблоков GregTech, а последняя машина призывает босса.</p>
+  </div>
+</section>
+
+<h2 id="bring-it-in">Как подвести ресурсы к машине</h2>
+<p>У каждого ресурса свой разъем. Вакуумный холодильник принимает вращение, Двигатель конвергенции принимает все три, а сборка может добавить и другие машины.</p>
+<ul class="lanes">
+  <li class="rotation"><a href="inputs.html#rotation"><img src="../img/tile-kinetic.png" alt="" width="64" height="64"><strong>Вращение</strong><span>Кинетический соединитель, приставленный к Входному разъему вращения, дает 32 SU на каждый RPM.</span></a></li>
+  <li class="source"><a href="inputs.html#source"><img src="../img/tile-source.png" alt="" width="64" height="64"><strong>Исток</strong><span>Входной разъем Истока вмещает 10 000. К нему приставляют Кувшин с Истоком или Реле Источника.</span></a></li>
+  <li class="mana"><a href="inputs.html#mana"><img src="../img/tile-mana.png" alt="" width="64" height="64"><strong>Мана</strong><span>Входной разъем маны вмещает 100 000. Его заполняют Распространители маны, нацеленные на него.</span></a></li>
+</ul>
+
+<h2 id="start">С чего начать</h2>
+<dl class="start">
+  <dt>Вы играете в сборку Arcvolt</dt>
+  <dd>Ваш первый Входной разъем вращения ставится на <a href="inputs.html#machines">Вакуумный холодильник</a>. Последняя машина сборки: <a href="engine.html">Двигатель конвергенции</a>.</dd>
+  <dt>Вы добавили мод в свой мир</dt>
+  <dd>Сначала прочитайте <a href="difficulty.html">Изменения в игре</a>: монстры и боссы становятся сильнее, а каждая смерть отнимает сердце. Все это можно ослабить в <a href="config.html">файле настроек</a>.</dd>
+  <dt>Вы делаете сборку</dt>
+  <dd>Кинетический соединитель и разъемы крафтятся по обычным рецептам. Двигатель конвергенции и все рецепты машин с вращением, Истоком или маной вы добавляете сами. В разделе <a href="pack-makers.html">Для создателей сборок</a> есть скрипты, которые можно копировать.</dd>
+</dl>
+
+<h2 id="requirements">Что нужно</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Мод</th><th scope="col">Версия</th><th scope="col">Обязателен?</th></tr></thead>
+<tbody>
+<tr><td>Forge</td><td>47.4.0 или новее, для Minecraft 1.20.1</td><td>Да</td></tr>
+<tr><td>GregTech CEu Modern</td><td>7.5.3 или новее, но ниже 8</td><td>Да</td></tr>
+<tr><td>Create</td><td>6.0.8 или новее, но ниже 6.1</td><td>Да</td></tr>
+<tr><td>Ars Nouveau</td><td>4.12.7 или новее, но ниже 5</td><td>Да</td></tr>
+<tr><td>Botania</td><td>1.20.1-456 или новее</td><td>Да</td></tr>
+<tr><td>KubeJS</td><td>2001.6.5 или новее</td><td>Только для написания рецептов</td></tr>
+<tr><td>L_Ender's Cataclysm</td><td>Для Minecraft 1.20.1</td><td>Только для финального босса по умолчанию</td></tr>
+</tbody></table></div>
+<p>Этим модам нужны свои библиотеки, например LDLib для GregTech. Приложение CurseForge ставит их само. Если ставите вручную, скачайте те, что просит страница каждого мода.</p>
+<p>Мод нужен и на сервере, и в игре у каждого игрока.</p>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

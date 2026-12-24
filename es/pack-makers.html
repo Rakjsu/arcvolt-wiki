@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es" data-language="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para creadores de packs | Wiki de Arcvolt Core</title>
+<meta name="description" content="Scripts de KubeJS para recetas y multibloques que usan rotación, Fuente y maná.">
+<meta property="og:title" content="Para creadores de packs | Wiki de Arcvolt Core">
+<meta property="og:description" content="Scripts de KubeJS para recetas y multibloques que usan rotación, Fuente y maná.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/pack-makers.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/pack-makers.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/pack-makers.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/pack-makers.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-pack-makers" data-words="{&quot;point&quot;: &quot;Apunta a un bloque para ver su nombre.&quot;, &quot;layer&quot;: &quot;Capa {n}&quot;, &quot;floor&quot;: &quot;Capa {n}, el suelo&quot;, &quot;roof&quot;: &quot;Capa {n}, el techo&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Pulsa Ctrl+C&quot;}">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki del Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Español</span><b class="hidden">Cambiar idioma</b></summary>
+    <ul><li><a href='../pack-makers.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/pack-makers.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/pack-makers.html' data-language='es' lang='es' hreflang='es' aria-current=true>Español</a></li><li><a href='../ru/pack-makers.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas de la wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Inicio</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotación, Fuente y maná</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergencia</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Cambios en el juego</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Archivo de configuración</a></li><li><a href='pack-makers.html' aria-current=page><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para creadores de packs</a><ul><li><a href='#keys'>Las tres entradas</a></li><li><a href='#recipes'>Recetas</a></li><li><a href='#machine'>Una máquina propia</a></li><li><a href='#engine'>El Motor de Convergencia</a></li><li><a href='#ids'>Nombres de bloques y objetos</a></li></ul></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solución de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Para creadores de packs</h1>
+<p class="lead">Con KubeJS, una receta puede pedir rotación, Fuente y maná, siempre que su máquina tenga las entradas correspondientes. Los scripts de esta página se probaron en GregTech CEu Modern 7.5.3 y KubeJS 2001.6.5.</p>
+
+<h2 id="keys">Las tres entradas</h2>
+<div class="table wide"><table>
+<thead><tr><th scope="col">Nombre en el script</th><th scope="col">Qué es</th><th scope="col">Cómo pedirlo</th></tr></thead>
+<tbody>
+<tr class="rotation"><td><code>arcvolt_su</code></td><td>Rotación, en SU</td><td>Por tick. La receta la necesita todo el tiempo y no se gasta nada.</td></tr>
+<tr class="source"><td><code>arcvolt_source</code></td><td>Fuente</td><td>Una vez, cuando empieza la receta</td></tr>
+<tr class="mana"><td><code>arcvolt_mana</code></td><td>Maná</td><td>Una vez, cuando empieza la receta</td></tr>
+</tbody></table></div>
+<p>La rotación va entre <code>.perTick(true)</code> y <code>.perTick(false)</code>; la Fuente y el maná quedan fuera. Si lo pides al revés, la receta nunca se ejecuta.</p>
+<p>Cuánto pedir depende de cuántas entradas tenga la máquina, porque se suman:</p>
+<ul>
+  <li>Una Entrada de Rotación recibe 32 SU por cada RPM: 2 048 SU a 64 RPM y 8 192 SU a 256 RPM, la velocidad máxima de Create.</li>
+  <li>Una Entrada de Fuente guarda 10 000.</li>
+  <li>Una Entrada de Maná guarda 100 000.</li>
+</ul>
+
+<h2 id="recipes">Recetas</h2>
+<figure class='code'><figcaption>kubejs/server_scripts/rune_press.js</figcaption><pre tabindex='0'><code>ServerEvents.recipes(event =&gt; {
+  const gt = event.recipes.gtceu
+
+  <i>// All three at once, in the machine from the startup script</i>
+  gt.rune_press('mypack:echo_shard')
+    .itemInputs('4x minecraft:amethyst_shard')
+    .itemOutputs('minecraft:echo_shard')
+    .input('arcvolt_source', 1000) <i>// taken once, when the recipe starts</i>
+    .input('arcvolt_mana', 500)
+    .perTick(true)
+    .input('arcvolt_su', 2048) <i>// needed the whole time: one coupler at 64 RPM</i>
+    .perTick(false)
+    .duration(100)
+    .EUt(30)
+
+  <i>// Rotation in the Vacuum Freezer, which already accepts one Kinetic Input Hatch</i>
+  gt.vacuum_freezer('mypack:blue_ice')
+    .itemInputs('9x minecraft:packed_ice')
+    .itemOutputs('minecraft:blue_ice')
+    .perTick(true)
+    .input('arcvolt_su', 4096)
+    .perTick(false)
+    .duration(200)
+    .EUt(480)
+})</code></pre></figure>
+
+<h2 id="machine">Una máquina propia</h2>
+<p>Entre las máquinas de GregTech, solo el Vacuum Freezer acepta una de estas entradas: una sola Entrada de Rotación. Ninguna acepta Fuente ni maná. Para cualquier otra cosa, haz un multibloque cuyas paredes acepten las entradas:</p>
+<figure class='code'><figcaption>kubejs/startup_scripts/rune_press.js</figcaption><pre tabindex='0'><code><i>// A 3x3x3 multiblock that can ask for rotation, source and mana.</i>
+const arcvoltHatch = name =&gt; Java.loadClass(`io.github.rakjsu.arcvolt.${name}`).ABILITY
+
+GTCEuStartupEvents.registry('gtceu:recipe_type', event =&gt; {
+  event.create('rune_press')
+    .category('multiblock')
+    .setEUIO('in')
+    .setMaxIOSize(1, 1, 0, 0) <i>// items in, items out, fluids in, fluids out</i>
+    .setMaxTooltips(7) <i>// room for the rotation, source and mana lines</i>
+    .setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
+})
+
+GTCEuStartupEvents.registry('gtceu:machine', event =&gt; {
+  event.create('rune_press', 'multiblock')
+    .rotationState(RotationState.NON_Y_AXIS)
+    .recipeType('rune_press')
+    .regressWhenWaiting(false) <i>// keep the progress when the shaft stops</i>
+    .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
+    .pattern(definition =&gt; FactoryBlockPattern.start()
+      .aisle('CCC', 'CCC', 'CCC')
+      .aisle('CCC', 'C#C', 'CCC')
+      .aisle('CCC', 'CSC', 'CCC')
+      .where('S', Predicates.controller(Predicates.blocks(definition.get())))
+      .where('#', Predicates.air())
+      .where('C', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get())
+        .or(Predicates.autoAbilities(definition.getRecipeTypes()))
+        .or(Predicates.abilities(arcvoltHatch('KineticInputHatch')).setMaxGlobalLimited(2))
+        .or(Predicates.abilities(arcvoltHatch('SourceInputHatch')).setMaxGlobalLimited(1))
+        .or(Predicates.abilities(arcvoltHatch('ManaInputHatch')).setMaxGlobalLimited(1)))
+      .build())
+    .workableCasingModel('gtceu:block/casings/solid/machine_casing_solid_steel',
+      'gtceu:block/multiblock/implosion_compressor')
+})</code></pre></figure>
+<ul>
+  <li><code>regressWhenWaiting(false)</code> conserva el progreso cuando el eje se detiene. Sin él, la receta pierde progreso mientras espera.</li>
+  <li><code>setMaxTooltips(7)</code> deja espacio en la página de la receta. Con las tres líneas habituales, no se ven las líneas de rotación, Fuente y maná.</li>
+  <li><code>setMaxGlobalLimited</code> fija cuántas entradas de cada tipo acepta la máquina.</li>
+</ul>
+<p>Ponle nombre a la máquina y a su página de recetas:</p>
+<figure class='code'><figcaption>kubejs/client_scripts/rune_press.js</figcaption><pre tabindex='0'><code>ClientEvents.lang('en_us', event =&gt; {
+  event.add('block.gtceu.rune_press', 'Rune Press')
+  event.add('gtceu.rune_press', 'Rune Press')
+})</code></pre></figure>
+<p>La documentación de GregTech ya cubre una versión más nueva, en la que el código de los patrones usa otros nombres. Para la 7.5.3, sigue el script de arriba.</p>
+
+<h2 id="engine">El Motor de Convergencia</h2>
+<p>Solo con el mod, el Motor no tiene recetas. Tu pack necesita dos: una para el controlador y otra que invoque al jefe. Los objetos de aquí son solo un ejemplo; el pack Arcvolt usa otros.</p>
+<figure class='code'><figcaption>kubejs/server_scripts/convergence_engine.js</figcaption><pre tabindex='0'><code>ServerEvents.recipes(event =&gt; {
+  <i>// The controller has no recipe of its own</i>
+  event.shaped('arcvolt_core:convergence_engine', ['PSP', 'MHM', 'PSP'], {
+    P: 'create:precision_mechanism',
+    S: 'ars_nouveau:source_gem',
+    M: 'botania:mana_pearl',
+    H: 'gtceu:luv_machine_hull'
+  })
+
+  <i>// The recipe that calls the boss: at most one item in and one item out, no fluids</i>
+  event.recipes.gtceu.convergence('mypack:call_the_boss')
+    .itemInputs('minecraft:nether_star')
+    .itemOutputs('minecraft:coal')
+    .input('arcvolt_source', 20000)
+    .input('arcvolt_mana', 200000)
+    .perTick(true)
+    .input('arcvolt_su', 24576)
+    .perTick(false)
+    .duration(3600)
+    .EUt(61440)
+})</code></pre></figure>
+<p>Lo que puede pedir una receta del Motor:</p>
+<ul>
+  <li>Hasta 20 000 de Fuente y 200 000 de maná, porque la máquina siempre tiene dos entradas de cada una.</li>
+  <li>Hasta 24 576 SU con tres Entradas de Rotación a 256 RPM, o 32 768 SU si el jugador construye la cuarta.</li>
+  <li>La energía que puedan dar de dos a cuatro Energy Hatch, de LuV a UV.</li>
+</ul>
+<p>Da a cada receta un objeto de entrada distinto. GregTech confunde dos recetas que parten de los mismos objetos.</p>
+<p>Elige el jefe y las recompensas en el <a href="config.html#engine">archivo de configuración</a>.</p>
+
+<h2 id="ids">Nombres de bloques y objetos</h2>
+<ul class="ids">
+  <li><code>arcvolt_core:kinetic_coupler</code></li>
+  <li><code>arcvolt_core:kinetic_input_hatch</code></li>
+  <li><code>arcvolt_core:source_input_hatch</code></li>
+  <li><code>arcvolt_core:mana_input_hatch</code></li>
+  <li><code>arcvolt_core:convergence_engine</code></li>
+  <li><code>arcvolt_core:harbinger_trophy</code></li>
+</ul>
+<footer>
+  <p>Esta wiki describe Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). ¿Estás atascado o has visto algún error? Pregunta en <a href="https://discord.gg/yPHehdCnrg">Discord</a>, donde se habla en inglés y en portugués.</p>
+  <p>Arcvolt Core es software libre bajo la LGPLv3, creado sobre GregTech CEu Modern, Create, Ars Nouveau y Botania. No lo hacen ni lo respaldan sus autores, Mojang ni Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

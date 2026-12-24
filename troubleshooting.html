@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting | Arcvolt Core wiki</title>
+<meta name="description" content="Common problems with Arcvolt Core and how to fix them.">
+<meta property="og:title" content="Troubleshooting | Arcvolt Core wiki">
+<meta property="og:description" content="Common problems with Arcvolt Core and how to fix them.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/troubleshooting.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/troubleshooting.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/troubleshooting.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/troubleshooting.html">
+<link rel="icon" href="img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-troubleshooting" data-words="{&quot;point&quot;: &quot;Point at a block to see its name.&quot;, &quot;layer&quot;: &quot;Layer {n}&quot;, &quot;floor&quot;: &quot;Layer {n}, the floor&quot;, &quot;roof&quot;: &quot;Layer {n}, the roof&quot;, &quot;copy&quot;: &quot;Copy&quot;, &quot;copied&quot;: &quot;Copied&quot;, &quot;press&quot;: &quot;Press Ctrl+C&quot;}">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>English</span><b class="hidden">Change language</b></summary>
+    <ul><li><a href='troubleshooting.html' data-language='en' lang='en' hreflang='en' aria-current=true>English</a></li><li><a href='pt/troubleshooting.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='es/troubleshooting.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='ru/troubleshooting.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Pages</summary>
+    <nav aria-label="Wiki pages"><ul><li><a href='index.html'><img src='img/arc_core.png' alt='' width='24' height='24'>Home</a></li><li><a href='inputs.html'><img src='img/arc_coupler.png' alt='' width='24' height='24'>Rotation, source and mana</a></li><li><a href='engine.html'><img src='img/arc_engine.png' alt='' width='24' height='24'>Convergence Engine</a></li><li><a href='difficulty.html'><img src='img/arc_boss.png' alt='' width='24' height='24'>Changes to the game</a></li><li><a href='config.html'><img src='img/arc_gear.png' alt='' width='24' height='24'>Config file</a></li><li><a href='pack-makers.html'><img src='img/arc_fixed.png' alt='' width='24' height='24'>For pack makers</a></li><li><a href='troubleshooting.html' aria-current=page><img src='img/arc_bug.png' alt='' width='24' height='24'>Troubleshooting</a><ul><li><a href='#no-rotation'>The machine shows 0 SU</a></li><li><a href='#empty-hatch'>A source or mana hatch stays empty</a></li><li><a href='#does-not-form'>The multiblock does not form</a></li><li><a href='#no-recipes'>The Convergence Engine has no recipes</a></li><li><a href='#no-boss'>The recipe ended and no boss came</a></li><li><a href='#too-hard'>Everything hits too hard</a></li><li><a href='#report'>Report a bug</a></li></ul></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Troubleshooting</h1>
+<p class="lead">Open the controller first. It lists each Arcvolt hatch, and shows in red the ones that have nothing.</p>
+
+<h2 id="no-rotation">The machine shows 0 SU</h2>
+<ul>
+  <li>Are the coupler's vents dark? Then no rotation reaches it. Check that the shaft touches the open end of the coupler, and that the network is not overstressed.</li>
+  <li>Do the vents glow, but the machine still shows 0? Then the back of the coupler is not against the front of the hatch, or the hatch was switched off with a Soft Mallet. To fix the first one, break the coupler, sneak, and click the front of the hatch with it.</li>
+  <li>Is there a number, but not enough? Each coupler delivers 32 SU per RPM. Raise the speed, or add a hatch if the machine takes more than one.</li>
+</ul>
+
+<h2 id="empty-hatch">A source or mana hatch stays empty</h2>
+<ul>
+  <li><strong>Source</strong>: the jar or relay must touch the front of the hatch, not a side. A relay needs source of its own to pass on, so check its link to the jar.</li>
+  <li><strong>Mana</strong>: check that the spreader has mana, points at the hatch, and that nothing blocks the way.</li>
+  <li>A hatch that was switched off, for example with a Soft Mallet, takes nothing.</li>
+</ul>
+
+<h2 id="does-not-form">The multiblock does not form</h2>
+<ul>
+  <li>The Convergence Engine takes all three hatches. The Vacuum Freezer takes only the kinetic one, and only one of it. Your modpack may add more machines that take them.</li>
+  <li>On the Convergence Engine, look for glass on an edge, a corner that is not LuV Machine Casing, an Energy Hatch below LuV or above UV, a Maintenance Hatch or another part that is not on the list, or something left inside the chamber.</li>
+  <li>The Engine needs exact numbers of some hatches. Compare yours with the <a href="engine.html#parts">list of parts</a>.</li>
+</ul>
+
+<h2 id="no-recipes">The Convergence Engine has no recipes</h2>
+<p>The mod does not include any. The Arcvolt pack does. In another pack, <a href="pack-makers.html#engine">add them with KubeJS</a>.</p>
+
+<h2 id="no-boss">The recipe ended and no boss came</h2>
+<p>The controller's screen says why. The <a href="engine.html#messages">table of messages</a> has what to do about each one.</p>
+
+<h2 id="too-hard">Everything hits too hard</h2>
+<p>The mod makes monsters and bosses stronger. <a href="difficulty.html#off">Turn it down or off</a> in the config file. The damage of The Harbinger is in <code>config/cataclysm-common.toml</code> instead.</p>
+
+<h2 id="report">Report a bug</h2>
+<p>Open a post in the <strong>mod-bugs</strong> forum on <a href="https://discord.gg/yPHehdCnrg">Discord</a>, or leave a comment on the mod's CurseForge page. Please include:</p>
+<ol>
+  <li>The version of the mod, and the modpack you play or your Forge version</li>
+  <li>What you did, what you expected and what happened</li>
+  <li>The file <code>logs/latest.log</code>, or the crash report</li>
+</ol>
+<footer>
+  <p>This wiki describes Arcvolt Core 0.6 for Minecraft 1.20.1 (Forge). Stuck, or found something wrong here? Ask on <a href="https://discord.gg/yPHehdCnrg">Discord</a>.</p>
+  <p>Arcvolt Core is free software under the LGPLv3, built on GregTech CEu Modern, Create, Ars Nouveau and Botania. It is not made or endorsed by their authors, by Mojang or by Microsoft.</p>
+</footer>
+</main>
+<script src="wiki.js" defer></script>
+</body>
+</html>

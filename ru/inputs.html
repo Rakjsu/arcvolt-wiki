@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вращение, Исток и мана | Вики Arcvolt Core</title>
+<meta name="description" content="Как подключить валы Create, Кувшины с Истоком и Распространители маны к мультиблоку GregTech.">
+<meta property="og:title" content="Вращение, Исток и мана | Вики Arcvolt Core">
+<meta property="og:description" content="Как подключить валы Create, Кувшины с Истоком и Распространители маны к мультиблоку GregTech.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/inputs.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/inputs.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/inputs.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/inputs.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-inputs" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../inputs.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/inputs.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/inputs.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/inputs.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a></li><li><a href='inputs.html' aria-current=page><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a><ul><li><a href='#rotation'>Вращение</a></li><li><a href='#source'>Исток</a></li><li><a href='#mana'>Мана</a></li><li><a href='#lights'>Что показывают огни</a></li><li><a href='#machines'>Какие машины их принимают</a></li><li><a href='#crafting'>Крафт</a></li></ul></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Вращение, Исток и мана</h1>
+<p class="lead">Каждый ресурс попадает в мультиблок через свой разъем. Разъем ставится в стену вместо блока корпуса, лицевой стороной наружу.</p>
+
+<h2 id="rotation">Вращение</h2>
+<figure class="path rotation"><img src="../img/path-rotation.png" width="768" height="288" alt="Слева направо: вращающийся вал с шестерней, Кинетический соединитель, Входной разъем вращения в стене машины."></figure>
+<ol class="steps">
+  <li>Поставьте <strong>Входной разъем вращения</strong> (Kinetic Input Hatch) в стену машины.</li>
+  <li>Присядьте и кликните <strong>Кинетическим соединителем</strong> (Kinetic Coupler) по лицевой стороне разъема. Соединитель сам повернется задней стороной к разъему.</li>
+  <li>Подведите вращающийся вал или шестерню к открытому концу соединителя. Подключается только этот конец.</li>
+</ol>
+<p>Соединитель отдает <strong>32 SU на каждый RPM</strong> и создает такую же нагрузку на вашу сеть Create. Направление вращения не важно.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Скорость</th><th scope="col">Один соединитель отдает</th></tr></thead>
+<tbody><tr><td>32 RPM</td><td>1 024 SU</td></tr><tr><td>64 RPM</td><td>2 048 SU</td></tr><tr><td>128 RPM</td><td>4 096 SU</td></tr><tr><td>256 RPM</td><td>8 192 SU</td></tr></tbody>
+</table></div>
+<ul>
+  <li>Вращение не накапливается. Пока рецепт идет, ему нужна вся эта мощность сразу, а если вал останавливается, рецепт ждет.</li>
+  <li>Перегруженная сеть ничего не отдает.</li>
+  <li>Если у машины несколько Входных разъемов вращения, их SU складываются.</li>
+  <li>Один Входной разъем вращения не может работать на два мультиблока сразу.</li>
+</ul>
+<figure><img src="../img/couplers.webp" width="1250" height="600" alt="Три Кинетических соединителя в игре. Слева их вентиляционные отверстия светятся оранжевым, справа они темные."><figcaption>Отверстия светятся, пока вал вращается. Темные отверстия значат, что вращения нет.</figcaption></figure>
+
+<h2 id="source">Исток</h2>
+<figure class="path source"><img src="../img/path-source.png" width="768" height="288" alt="Кувшин с Истоком вплотную к Входному разъему Истока в стене машины."></figure>
+<ol class="steps">
+  <li>Поставьте <strong>Входной разъем Истока</strong> (Source Input Hatch) в стену машины.</li>
+  <li>Присядьте и поставьте <strong>Кувшин с Истоком</strong> вплотную к его лицевой стороне. Подойдет и <strong>Реле Источника</strong>, связанное с кувшином, если сам кувшин стоит в другом месте.</li>
+</ol>
+<p>Разъем вмещает <strong>10 000 Истока</strong>, как и кувшин. Два раза в секунду он забирает из блока перед собой столько, сколько влезает. Рецепт забирает нужный Исток один раз, при запуске.</p>
+
+<h2 id="mana">Мана</h2>
+<figure class="path mana"><img src="../img/path-mana.png" width="768" height="288" alt="Распространитель маны слева выпускает заряды маны во Входной разъем маны в стене машины."></figure>
+<ol class="steps">
+  <li>Поставьте <strong>Входной разъем маны</strong> (Mana Input Hatch) в стену машины.</li>
+  <li>Нацельте на него <strong>Распространитель маны</strong>. Возьмите Жезл леса, присядьте и щелкните правой кнопкой по воздуху, пока жезл не перейдет в Режим привязки. Затем, присев, щелкните правой кнопкой по распространителю, а потом по разъему.</li>
+</ol>
+<p>Заряд может попасть в любую сторону разъема. Разъем вмещает <strong>100 000 маны</strong>, в десять раз меньше, чем Бассейн маны. Один обычный распространитель заполняет его медленно, поэтому поставьте несколько или возьмите более мощные.</p>
+
+<h2 id="lights">Что показывают огни</h2>
+<figure><img src="../img/hatches.webp" width="1248" height="736" alt="Ряд Входных разъемов маны и ряд Входных разъемов Истока, от полных слева до пустых справа."><figcaption>От полного к пустому. Кувшин перед разъемом закрывает кристалл, поэтому вокруг кольца загораются еще и точки.</figcaption></figure>
+<div class="table"><table>
+<thead><tr><th scope="col">Огни</th><th scope="col">Разъем</th></tr></thead>
+<tbody><tr><td>Не горят</td><td>Пуст</td></tr><tr><td>Нижняя треть</td><td>Заполнен меньше чем наполовину</td></tr><tr><td>Две трети</td><td>Заполнен наполовину или больше</td></tr><tr><td>Горят все</td><td>Полон</td></tr></tbody>
+</table></div>
+<p>Точное число смотрите, открыв разъем или контроллер. Пустой разъем выделен красным.</p>
+
+<h2 id="machines">Какие машины их принимают</h2>
+<ul>
+  <li><strong>Вакуумный холодильник</strong>: один Входной разъем вращения вместо блока «Морозостойкий алюминиевый корпус». Холодильник работает и без него. Разъем нужен только рецептам со строкой о вращении в EMI или JEI, и в этой строке указано, сколько SU. В сборке Arcvolt рецепту «Гелий (Жидкость)» нужно 4 096 SU: один соединитель на 128 RPM.</li>
+  <li><strong><a href="engine.html">Двигатель конвергенции</a></strong> (Convergence Engine): все три сразу.</li>
+</ul>
+<p>С этим модом Вакуумный холодильник еще и сохраняет прогресс, пока чего-то ждет.</p>
+<p>Другие мультиблоки GregTech эти разъемы не принимают. Сборка может добавить <a href="pack-makers.html#machine">собственные машины</a>, которые их принимают.</p>
+
+<h2 id="crafting">Крафт</h2>
+<p>Сборка может менять эти рецепты. Если сомневаетесь, верьте EMI или JEI в своей игре.</p>
+<div class="recipes">
+  <section><h3>Кинетический соединитель</h3><ol class='grid3' aria-label='Сетка крафта: слева направо и сверху вниз'><li class='empty' aria-hidden='true'></li><li>Вал</li><li class='empty' aria-hidden='true'></li><li>Сталь (Пластина)</li><li>Андезитовый корпус</li><li>Сталь (Пластина)</li><li class='empty' aria-hidden='true'></li><li>Сталь (Пластина)</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Входной разъем вращения</h3><ol class='grid3' aria-label='Сетка крафта: слева направо и сверху вниз'><li class='empty' aria-hidden='true'></li><li>Вал</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Оболочка машины (LV)</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Вал</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Входной разъем Истока</h3><ol class='grid3' aria-label='Сетка крафта: слева направо и сверху вниз'><li class='empty' aria-hidden='true'></li><li>Исходный самоцвет</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Оболочка машины (LV)</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Исходный самоцвет</li><li class='empty' aria-hidden='true'></li></ol></section>
+  <section><h3>Входной разъем маны</h3><ol class='grid3' aria-label='Сетка крафта: слева направо и сверху вниз'><li class='empty' aria-hidden='true'></li><li>Манажемчуг</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Оболочка машины (LV)</li><li class='empty' aria-hidden='true'></li><li class='empty' aria-hidden='true'></li><li>Манажемчуг</li><li class='empty' aria-hidden='true'></li></ol></section>
+</div>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

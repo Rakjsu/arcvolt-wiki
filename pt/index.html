@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR" data-language="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Início | Wiki do Arcvolt Core</title>
+<meta name="description" content="Como usar a rotação do Create, o Source do Ars Nouveau e a mana da Botania em multiblocos do GregTech.">
+<meta property="og:title" content="Início | Wiki do Arcvolt Core">
+<meta property="og:description" content="Como usar a rotação do Create, o Source do Ars Nouveau e a mana da Botania em multiblocos do GregTech.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/index.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/index.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/index.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/index.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-index" data-words="{&quot;point&quot;: &quot;Aponte para um bloco para ver o nome dele.&quot;, &quot;layer&quot;: &quot;Camada {n}&quot;, &quot;floor&quot;: &quot;Camada {n}, o chão&quot;, &quot;roof&quot;: &quot;Camada {n}, o teto&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Aperte Ctrl+C&quot;}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki do Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Português</span><b class="hidden">Mudar o idioma</b></summary>
+    <ul><li><a href='../index.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/index.html' data-language='pt' lang='pt-BR' hreflang='pt-BR' aria-current=true>Português</a></li><li><a href='../es/index.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/index.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas da wiki"><ul><li><a href='index.html' aria-current=page><img src='../img/arc_core.png' alt='' width='24' height='24'>Início</a><ul><li><a href='#bring-it-in'>Leve para dentro de uma máquina</a></li><li><a href='#start'>Por onde começar</a></li><li><a href='#requirements'>O que você precisa</a></li></ul></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotação, Source e mana</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergência</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Mudanças no jogo</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Arquivo de configuração</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para quem faz modpacks</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solução de problemas</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<section class="hero">
+  <canvas id="core" width="256" height="128" aria-hidden="true"></canvas>
+  <div>
+    <h1>Arcvolt Core</h1>
+    <p>A rotação do Create, o Source do Ars Nouveau e a mana da Botania como entradas para multiblocos do GregTech, e uma última máquina que chama um chefe.</p>
+  </div>
+</section>
+
+<h2 id="bring-it-in">Leve para dentro de uma máquina</h2>
+<p>Cada um tem a sua própria entrada. O Vacuum Freezer aceita rotação, o Motor de Convergência aceita os três, e um modpack pode somar outras máquinas.</p>
+<ul class="lanes">
+  <li class="rotation"><a href="inputs.html#rotation"><img src="../img/tile-kinetic.png" alt="" width="64" height="64"><strong>Rotação</strong><span>Um Acoplador Cinético encostado numa Entrada de Rotação: 32 SU para cada RPM.</span></a></li>
+  <li class="source"><a href="inputs.html#source"><img src="../img/tile-source.png" alt="" width="64" height="64"><strong>Source</strong><span>Um Jarro de Source ou um Relé de Source encostado numa Entrada de Source, que guarda 10.000.</span></a></li>
+  <li class="mana"><a href="inputs.html#mana"><img src="../img/tile-mana.png" alt="" width="64" height="64"><strong>Mana</strong><span>Dispersores de Mana apontados para uma Entrada de Mana, que guarda 100.000.</span></a></li>
+</ul>
+
+<h2 id="start">Por onde começar</h2>
+<dl class="start">
+  <dt>Você joga o modpack Arcvolt</dt>
+  <dd>Sua primeira Entrada de Rotação vai no <a href="inputs.html#machines">Vacuum Freezer</a>. A última máquina do pack é o <a href="engine.html">Motor de Convergência</a>.</dd>
+  <dt>Você pôs o mod no seu próprio mundo</dt>
+  <dd>Leia antes as <a href="difficulty.html">Mudanças no jogo</a>: monstros e chefes ficam mais fortes, e cada morte tira um coração. Dá para diminuir tudo isso no <a href="config.html">arquivo de configuração</a>.</dd>
+  <dt>Você faz um modpack</dt>
+  <dd>O acoplador e as entradas vêm com receitas de criação. O Motor de Convergência, e toda receita de máquina que usa rotação, Source ou mana, ficam por sua conta. A página <a href="pack-makers.html">Para quem faz modpacks</a> tem scripts que você pode copiar.</dd>
+</dl>
+
+<h2 id="requirements">O que você precisa</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Mod</th><th scope="col">Versão</th><th scope="col">Precisa?</th></tr></thead>
+<tbody>
+<tr><td>Forge</td><td>47.4.0 ou mais recente, para Minecraft 1.20.1</td><td>Sim</td></tr>
+<tr><td>GregTech CEu Modern</td><td>7.5.3 ou mais recente, abaixo da 8</td><td>Sim</td></tr>
+<tr><td>Create</td><td>6.0.8 ou mais recente, abaixo da 6.1</td><td>Sim</td></tr>
+<tr><td>Ars Nouveau</td><td>4.12.7 ou mais recente, abaixo da 5</td><td>Sim</td></tr>
+<tr><td>Botania</td><td>1.20.1-456 ou mais recente</td><td>Sim</td></tr>
+<tr><td>KubeJS</td><td>2001.6.5 ou mais recente</td><td>Só para escrever receitas</td></tr>
+<tr><td>L_Ender's Cataclysm</td><td>Para Minecraft 1.20.1</td><td>Só para o chefe final padrão</td></tr>
+</tbody></table></div>
+<p>Esses mods precisam de bibliotecas próprias, como a LDLib do GregTech. O aplicativo da CurseForge instala tudo para você. Se instalar na mão, pegue as que a página de cada mod pede.</p>
+<p>O mod vai no servidor e no jogo de cada jogador.</p>
+<footer>
+  <p>Esta wiki descreve o Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). Travou em algo ou achou um erro aqui? Pergunte no <a href="https://discord.gg/yPHehdCnrg">Discord</a>, onde se fala inglês e português.</p>
+  <p>O Arcvolt Core é software livre sob a LGPLv3, feito sobre GregTech CEu Modern, Create, Ars Nouveau e Botania. Ele não é feito nem aprovado pelos autores desses mods, pela Mojang ou pela Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

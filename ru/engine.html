@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Двигатель конвергенции | Вики Arcvolt Core</title>
+<meta name="description" content="Как собрать Двигатель конвергенции 5x5x5, запитать его и победить босса, которого он призывает.">
+<meta property="og:title" content="Двигатель конвергенции | Вики Arcvolt Core">
+<meta property="og:description" content="Как собрать Двигатель конвергенции 5x5x5, запитать его и победить босса, которого он призывает.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/engine.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/engine.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/engine.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/engine.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-engine" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../engine.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/engine.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/engine.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/engine.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a></li><li><a href='engine.html' aria-current=page><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a><ul><li><a href='#build'>Как собрать</a></li><li><a href='#parts'>Детали</a></li><li><a href='#run'>Как запустить</a></li><li><a href='#boss'>Босс</a></li><li><a href='#rewards'>Награды</a></li><li><a href='#messages'>Что пишет экран</a></li></ul></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Двигатель конвергенции (Convergence Engine)</h1>
+<p class="lead">Машина 5×5×5, которая одновременно тратит вращение, Исток, ману и энергию. Когда ее рецепт заканчивается, перед ней появляется босс.</p>
+<figure><img src="../img/core.webp" width="1580" height="380" alt="Внутри камеры: три потока света питают ядро, которое растет и к концу краснеет."><figcaption>Начало, середина и конец рецепта, вид сквозь Ламинированное стекло.</figcaption></figure>
+
+<h2 id="build">Как собрать</h2>
+<p>Выберите слой, чтобы увидеть, где стоит каждый блок. Эта схема работает в игре как есть. Разъемы можно переставлять: подойдет любое место на стенах или ребрах. Стена: средние 3×3 блока каждой стороны. Ребро: линия блоков между двумя углами.</p>
+<div class="builder" id="builder">
+  <div class="layers" role="group" aria-label="Слой"></div>
+  <div class="floor"><p class="where">Сзади</p><div class="tiles"></div><p class="where">Спереди, где появляется босс</p></div>
+  <div class="legend"><p class="told" aria-live="polite">Наведите курсор на блок, чтобы увидеть его название.</p><ul></ul></div>
+  <noscript>Для просмотра слоев нужен JavaScript. В списке ниже есть все детали.</noscript>
+</div>
+<script type="application/json" id="engine-data">{"layers": [[["corner", "energy", "casing", "energy", "corner"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["casing", "casing", "casing", "casing", "casing"], ["corner", "casing", "casing", "casing", "corner"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "bus_out", "casing", "bus_in", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "source"], ["casing", "casing", "controller", "casing", "casing"]], [["casing", "glass", "glass", "glass", "casing"], ["casing", "air", "air", "air", "casing"], ["kinetic", "air", "air", "air", "casing"], ["casing", "air", "air", "air", "casing"], ["casing", "casing", "casing", "casing", "casing"]], [["corner", "casing", "casing", "casing", "corner"], ["casing", "glass", "glass", "glass", "casing"], ["casing", "mana", "glass", "mana", "casing"], ["casing", "glass", "glass", "glass", "casing"], ["corner", "casing", "casing", "casing", "corner"]]], "names": {"corner": "Корпус машины (LuV)", "casing": "Крепкий вольфрамо-стальной корпус", "glass": "Ламинированное стекло", "air": "Пустая камера", "energy": "Энергетический входной разъем (LuV)", "bus_in": "Предметный входной люк", "bus_out": "Предметный выходной люк", "kinetic": "Входной разъем вращения", "source": "Входной разъем Истока", "mana": "Входной разъем маны", "controller": "Двигатель конвергенции"}}</script>
+
+<h2 id="parts">Детали</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Деталь</th><th scope="col">Сколько</th><th scope="col">Где</th></tr></thead>
+<tbody>
+<tr><td>Двигатель конвергенции</td><td>1</td><td>Центр передней стороны</td></tr>
+<tr><td>Корпус машины (LuV)</td><td>8</td><td>Углы</td></tr>
+<tr><td>Энергетический входной разъем, от LuV до UV</td><td>от 2 до 4</td><td>Стены или ребра</td></tr>
+<tr><td>Входной разъем вращения</td><td>3 или 4</td><td>Стены или ребра</td></tr>
+<tr><td>Входной разъем Истока</td><td>2</td><td>Стены или ребра</td></tr>
+<tr><td>Входной разъем маны</td><td>2</td><td>Стены или ребра</td></tr>
+<tr><td>Предметный входной люк, любого уровня</td><td>1</td><td>Стены или ребра</td></tr>
+<tr><td>Предметный выходной люк, любого уровня</td><td>1</td><td>Стены или ребра</td></tr>
+<tr><td>Крепкий вольфрамо-стальной корпус</td><td>До 78</td><td>Все оставшиеся места</td></tr>
+<tr><td>Ламинированное стекло</td><td>Сколько угодно</td><td>Только на стенах, вместо корпусов</td></tr>
+</tbody></table></div>
+<p>Камера 3×3×3 в центре должна быть пустой. Ничего, кроме этого списка, не подходит. Например, если поставить Люк обслуживания, машина не соберется.</p>
+
+<h2 id="run">Как запустить</h2>
+<p>В моде нет рецепта для Двигателя, потому что цену задает сборка. В сборке <strong>Arcvolt</strong> рецепт запускается сам, как только все, что перечислено ниже, на месте. Он идет три минуты и стоит:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Ресурс</th><th scope="col">Количество</th><th scope="col">Что это значит</th></tr></thead>
+<tbody>
+<tr><td>Квантовая звезда</td><td>1</td><td>В Предметном входном люке</td></tr>
+<tr class="rotation"><td>Вращение</td><td>24 576 SU, все время</td><td>Три соединителя на 256 RPM</td></tr>
+<tr class="source"><td>Исток</td><td>20 000</td><td>Оба Входных разъема Истока полны</td></tr>
+<tr class="mana"><td>Мана</td><td>200 000</td><td>Оба Входных разъема маны полны</td></tr>
+<tr><td>Энергия</td><td>61 440 EU/t</td><td>Два Энергетических входных разъема (LuV)</td></tr>
+</tbody></table></div>
+<p>Если вращение остановится, рецепт будет ждать и сохранит прогресс. Ближе к концу свет в камере краснеет: готовьтесь к бою. Кроме того, рецепт кладет Пепел в Предметный выходной люк.</p>
+
+<h2 id="boss">Босс</h2>
+<p>Босс появляется на открытой земле примерно в 14 блоках перед машиной. Ему нужны твердая земля, отсутствие воды и достаточно места. Он появляется, только если кто-то находится в пределах 48 блоков, а сложность выше, чем «Мирная». Пока эти условия не выполнены, он ждет, даже если сервер перезапустить.</p>
+<ul>
+  <li>Каждый рецепт призывает одного босса. Следующий рецепт не начнется и ничего не потратит, пока этот босс не исчезнет.</li>
+  <li>При настройках по умолчанию Предвестник не ломает и не поджигает блоки, так что ваша база в безопасности.</li>
+  <li>Стены его не держат. Если босс 10 секунд не видит ближайшего игрока в пределах 48 блоков, он телепортируется на несколько блоков от этого игрока.</li>
+  <li>Если сломать контроллер после конца рецепта, но до появления босса, вам вернется потраченный предмет, в сборке Arcvolt это Квантовая звезда. Исток, мана и энергия пропадут.</li>
+</ul>
+
+<h2 id="rewards">Награды</h2>
+<p>Награды получает тот, кто ударил босса хотя бы один раз, даже если погиб или ушел до конца боя. Их получает и тот, кто в момент смерти босса находится в пределах 48 блоков, если босса бил другой игрок. Если в этот момент вы мертвы или не в сети, награды дождутся вас.</p>
+<ul>
+  <li><strong>Трофей Предвестника</strong> (Harbinger Trophy): по одному за каждую победу.</li>
+  <li><strong>Творческие предметы</strong>: один раз на игрока, вместе с первым трофеем. Это блоки из творческого режима, которые никогда не заканчиваются, например бесконечная энергия и хранилище.</li>
+</ul>
+<div class='table '><table><thead><tr><th scope='col'>Мод</th><th scope='col'>Предметы</th></tr></thead><tbody><tr><td>GregTech</td><td>Творческий источник энергии, Творческий сундук, Творческий резервуар, Творческий люк доступа к данным, Творческий источник вычислений</td></tr><tr><td>Create</td><td>Творческий двигатель, Творческий ящик, Творческий жидкостный бак</td></tr><tr><td>Ars Nouveau</td><td>Творческий кувшин с Истоком</td></tr><tr><td>Botania</td><td>Неиссякаемый бассейн порочного удовольствия</td></tr><tr><td>Applied Energistics 2</td><td>Творческое энергохранилище, Творческая МЭ предметная ячейка, Творческая МЭ жидкостная ячейка</td></tr></tbody></table></div>
+<p>Предметы из модов, которых у вас нет, пропускаются. Вы можете <a href="config.html#engine">изменить список</a>.</p>
+<p>Победа на сложности «Мирная» ничего не дает, а удары машин, таких как Автономный активатор из Create, не засчитываются.</p>
+
+<h2 id="messages">Что пишет экран</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Сообщение</th><th scope="col">Что делать</th></tr></thead>
+<tbody>
+<tr><td>Рецепт готов. Босс ждет, пока кто-нибудь подойдет ближе чем на 48 блоков.</td><td>Подойдите ближе.</td></tr>
+<tr><td>Рецепт готов. Босс ждет, пока сложность не станет выше «Мирной».</td><td>Повысьте сложность.</td></tr>
+<tr><td>Рецепт готов, но перед Двигателем нет свободной земли.</td><td>Расчистите ровную площадку перед контроллером, начиная с 14 блоков от него.</td></tr>
+<tr><td>Босса в последний раз видели в точке X, Y, Z. Следующий рецепт ждет, пока его не станет.</td><td>Идите туда и закончите бой.</td></tr>
+<tr><td>Босса "…" не существует, поэтому ни один рецепт не запустится. Исправьте это в arcvolt_core-common.toml.</td><td>Установите мод, в котором есть этот босс, или выберите другого в <a href="config.html#engine">файле настроек</a>.</td></tr>
+</tbody></table></div>
+<figure><img src="../img/front.webp" width="1024" height="234" alt="Лицевая сторона контроллера в трех состояниях: темная, яркая и тусклая."><figcaption>Лицевая сторона контроллера: простаивает, работает и ждет чего-то.</figcaption></figure>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

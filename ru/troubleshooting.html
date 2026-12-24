@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Решение проблем | Вики Arcvolt Core</title>
+<meta name="description" content="Частые проблемы с Arcvolt Core и как их исправить.">
+<meta property="og:title" content="Решение проблем | Вики Arcvolt Core">
+<meta property="og:description" content="Частые проблемы с Arcvolt Core и как их исправить.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/troubleshooting.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/troubleshooting.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/troubleshooting.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/troubleshooting.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-troubleshooting" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../troubleshooting.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/troubleshooting.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/troubleshooting.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/troubleshooting.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html' aria-current=page><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a><ul><li><a href='#no-rotation'>Машина показывает 0 SU</a></li><li><a href='#empty-hatch'>Разъем Истока или маны остается пустым</a></li><li><a href='#does-not-form'>Мультиблок не собирается</a></li><li><a href='#no-recipes'>У Двигателя конвергенции нет рецептов</a></li><li><a href='#no-boss'>Рецепт закончился, а босс не пришел</a></li><li><a href='#too-hard'>Все бьют слишком сильно</a></li><li><a href='#report'>Как сообщить об ошибке</a></li></ul></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Решение проблем</h1>
+<p class="lead">Сначала откройте контроллер. Он перечисляет все разъемы Arcvolt и красным показывает те, в которых ничего нет.</p>
+
+<h2 id="no-rotation">Машина показывает 0 SU</h2>
+<ul>
+  <li>Вентиляционные отверстия соединителя темные? Значит, вращение до него не доходит. Проверьте, что вал касается открытого конца Кинетического соединителя (Kinetic Coupler) и что сеть не перегружена.</li>
+  <li>Отверстия светятся, а машина все равно показывает 0? Тогда задняя сторона соединителя не прилегает к лицевой стороне Входного разъема вращения (Kinetic Input Hatch) или разъем отключили инструментом «Киянка». Чтобы исправить первое, сломайте соединитель, присядьте и кликните им по лицевой стороне разъема.</li>
+  <li>Число есть, но его мало? Один соединитель отдает 32 SU на каждый RPM. Увеличьте скорость или добавьте разъем, если машина принимает больше одного.</li>
+</ul>
+
+<h2 id="empty-hatch">Разъем Истока или маны остается пустым</h2>
+<ul>
+  <li><strong>Исток</strong>: кувшин или реле должны касаться лицевой стороны Входного разъема Истока (Source Input Hatch), а не боковой. Реле нужен собственный Исток, чтобы передавать его дальше, поэтому проверьте его связь с кувшином.</li>
+  <li><strong>Мана</strong>: проверьте, что в распространителе есть мана, что он направлен на Входной разъем маны (Mana Input Hatch) и что ничто не загораживает путь.</li>
+  <li>Отключенный разъем, например инструментом «Киянка», ничего не принимает.</li>
+</ul>
+
+<h2 id="does-not-form">Мультиблок не собирается</h2>
+<ul>
+  <li>Двигатель конвергенции (Convergence Engine) принимает все три разъема. Вакуумный холодильник принимает только кинетический, и только один. Ваша сборка может добавить другие машины, которые их принимают.</li>
+  <li>В Двигателе конвергенции ищите ошибки: стекло на ребре, угол не из блоков «Корпус машины (LuV)», Энергетический входной разъем ниже LuV или выше UV, Люк обслуживания или другая деталь не из списка, а также что-то оставленное внутри камеры.</li>
+  <li>Двигателю нужно точное число некоторых разъемов. Сравните свои с <a href="engine.html#parts">списком деталей</a>.</li>
+</ul>
+
+<h2 id="no-recipes">У Двигателя конвергенции нет рецептов</h2>
+<p>В моде их нет. В сборке Arcvolt они есть. В другой сборке <a href="pack-makers.html#engine">добавьте их через KubeJS</a>.</p>
+
+<h2 id="no-boss">Рецепт закончился, а босс не пришел</h2>
+<p>Причина написана на экране контроллера. В <a href="engine.html#messages">таблице сообщений</a> указано, что делать в каждом случае.</p>
+
+<h2 id="too-hard">Все бьют слишком сильно</h2>
+<p>Мод делает монстров и боссов сильнее. <a href="difficulty.html#off">Ослабьте или отключите это</a> в файле настроек. Урон Предвестника указан в <code>config/cataclysm-common.toml</code>.</p>
+
+<h2 id="report">Как сообщить об ошибке</h2>
+<p>Создайте тему в форуме <strong>mod-bugs</strong> на <a href="https://discord.gg/yPHehdCnrg">Discord</a> или оставьте комментарий на странице мода в CurseForge. Пожалуйста, укажите:</p>
+<ol>
+  <li>Версию мода и сборку, в которую вы играете, или вашу версию Forge</li>
+  <li>Что вы делали, чего ожидали и что произошло</li>
+  <li>Файл <code>logs/latest.log</code> или отчет о сбое</li>
+</ol>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

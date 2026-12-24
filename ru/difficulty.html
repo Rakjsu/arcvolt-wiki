@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru" data-language="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Изменения в игре | Вики Arcvolt Core</title>
+<meta name="description" content="Что Arcvolt Core меняет в монстрах, боссах и смерти и как это отключить.">
+<meta property="og:title" content="Изменения в игре | Вики Arcvolt Core">
+<meta property="og:description" content="Что Arcvolt Core меняет в монстрах, боссах и смерти и как это отключить.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/difficulty.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/difficulty.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/difficulty.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/difficulty.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-difficulty" data-words="{&quot;point&quot;: &quot;Наведите курсор на блок, чтобы увидеть его название.&quot;, &quot;layer&quot;: &quot;Слой {n}&quot;, &quot;floor&quot;: &quot;Слой {n}, пол&quot;, &quot;roof&quot;: &quot;Слой {n}, потолок&quot;, &quot;copy&quot;: &quot;Копировать&quot;, &quot;copied&quot;: &quot;Скопировано&quot;, &quot;press&quot;: &quot;Нажмите Ctrl+C&quot;}">
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Вики Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Русский</span><b class="hidden">Сменить язык</b></summary>
+    <ul><li><a href='../difficulty.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/difficulty.html' data-language='pt' lang='pt-BR' hreflang='pt-BR'>Português</a></li><li><a href='../es/difficulty.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/difficulty.html' data-language='ru' lang='ru' hreflang='ru' aria-current=true>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Страницы</summary>
+    <nav aria-label="Страницы вики"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Главная</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Вращение, Исток и мана</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Двигатель конвергенции</a></li><li><a href='difficulty.html' aria-current=page><img src='../img/arc_boss.png' alt='' width='24' height='24'>Изменения в игре</a><ul><li><a href='#monsters'>Монстры</a></li><li><a href='#bosses'>Боссы</a></li><li><a href='#team'>Игра в группе</a></li><li><a href='#wounds'>Потеря сердец</a></li><li><a href='#off'>Как отключить</a></li></ul></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Файл настроек</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Для создателей сборок</a></li><li><a href='troubleshooting.html'><img src='../img/arc_bug.png' alt='' width='24' height='24'>Решение проблем</a></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Изменения в игре</h1>
+<p class="lead">Мод создавали для хардкорной сборки, поэтому он делает бои сложнее. Каждое число на этой странице есть в <a href="config.html">файле настроек</a>.</p>
+
+<h2 id="monsters">Монстры</h2>
+<div class='table '><table><thead><tr><th scope='col'>Измерение</th><th scope='col'>Здоровье монстров</th><th scope='col'>Урон монстров</th></tr></thead><tbody><tr><td>Сумеречный лес</td><td>×1,25</td><td>×1,25</td></tr><tr><td>Незер</td><td>×1,5</td><td>×1,5</td></tr><tr><td>Энд</td><td>×2</td><td>×1,75</td></tr></tbody></table></div>
+<p>Обычный мир не меняется: там монстры сохраняют обычные здоровье и урон. У боссов своя таблица ниже, и эта таблица на них не действует.</p>
+<p>В каждом измерении, и в Обычном мире тоже, одновременно помещается больше монстров: лимит вырастает с 70 до 105.</p>
+<p>Полоски здоровья и подсказки по-прежнему показывают исходное число. Мод не повышает здоровье монстра, а ослабляет действие каждого удара по нему.</p>
+
+<h2 id="bosses">Боссы</h2>
+<div class='table '><table><thead><tr><th scope='col'>Босс</th><th scope='col'>Итоговое здоровье</th><th scope='col'>Урон</th></tr></thead><tbody><tr><td>Нага</td><td>600</td><td>×1,5</td></tr><tr><td>Лич</td><td>600</td><td>×1,25</td></tr><tr><td>Гидра</td><td>1 080</td><td>без изменений</td></tr><tr><td>Ур-гаст</td><td>1 000</td><td>×1,25</td></tr><tr><td>Снежная королева</td><td>1 000</td><td>×1,5</td></tr><tr><td>Гриботавр</td><td>150</td><td>×1,25</td></tr><tr><td>Призрак рыцаря (каждый)</td><td>44</td><td>×1,25</td></tr><tr><td>Альфа-йети</td><td>250</td><td>×1,25</td></tr><tr><td>Визер</td><td>900</td><td>×2</td></tr><tr><td>Эндер-дракон</td><td>600</td><td>×1,5</td></tr><tr><td>Страж Гайи</td><td>700</td><td>×0,9</td></tr><tr><td>Предвестник</td><td>1 500</td><td>задает Cataclysm</td></tr></tbody></table></div>
+<p>Урон применяется к ударам по игрокам, до учета брони. Здоровье одинаково на любой сложности. Лечение уменьшается так же, чтобы босс не восстанавливал больше, чем положено.</p>
+<p>Мод не трогает других боссов Cataclysm. У того мода свой файл, <code>config/cataclysm-common.toml</code>, и сборка Arcvolt меняет в нем некоторые числа, в том числе урон Предвестника.</p>
+
+<h2 id="team">Игра в группе</h2>
+<p>Каждый дополнительный игрок в пределах 48 блоков добавляет боссу еще половину его здоровья, но не больше чем для четырех игроков:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Игроков рядом</th><th scope="col">Здоровье босса</th></tr></thead>
+<tbody><tr><td>1</td><td>×1</td></tr><tr><td>2</td><td>×1,5</td></tr><tr><td>3</td><td>×2</td></tr><tr><td>4 или больше</td><td>×2,5</td></tr></tbody>
+</table></div>
+<p>Предвестник тут исключение: его здоровье одинаково при любом числе игроков.</p>
+
+<h2 id="wounds">Потеря сердец</h2>
+<p>Каждая смерть отнимает одно сердце от вашего максимума, но всего не больше трех. Со временем сердца не возвращаются. Съешьте <strong>Золотое яблоко</strong> или Зачарованное золотое яблоко, и одно сердце вернется.</p>
+
+<h2 id="off">Как отключить</h2>
+<p>В <code>config/arcvolt_core-common.toml</code>:</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Чтобы вернуть это в норму</th><th scope="col">Задайте</th></tr></thead>
+<tbody>
+<tr><td>Сердца, теряемые при смерти</td><td><code>max_wounds = 0</code></td></tr>
+<tr><td>Число монстров</td><td><code>monster_cap = 70</code></td></tr>
+<tr><td>Монстры в измерении</td><td><code>health = 1.0</code> и <code>damage = 1.0</code> в разделе этого измерения</td></tr>
+<tr><td>Босс</td><td><code>damage = 1.0</code>, а в <code>health</code> максимальное здоровье, которое игра показывает у него</td></tr>
+<tr><td>Дополнительное здоровье для групп</td><td><code>health_per_player = 0.0</code></td></tr>
+</tbody></table></div>
+<footer>
+  <p>Эта вики описывает Arcvolt Core 0.6 для Minecraft 1.20.1 (Forge). Что-то не получается или нашли ошибку? Спросите в <a href="https://discord.gg/yPHehdCnrg">Discord</a>. Там говорят по-английски и по-португальски.</p>
+  <p>Arcvolt Core распространяется свободно по лицензии LGPLv3 и построен на GregTech CEu Modern, Create, Ars Nouveau и Botania. Авторы этих модов, Mojang и Microsoft его не создавали и не одобряли.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

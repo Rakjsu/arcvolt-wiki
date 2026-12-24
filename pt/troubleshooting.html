@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR" data-language="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solução de problemas | Wiki do Arcvolt Core</title>
+<meta name="description" content="Problemas comuns do Arcvolt Core e como resolver.">
+<meta property="og:title" content="Solução de problemas | Wiki do Arcvolt Core">
+<meta property="og:description" content="Problemas comuns do Arcvolt Core e como resolver.">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/troubleshooting.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/troubleshooting.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/troubleshooting.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/troubleshooting.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-troubleshooting" data-words="{&quot;point&quot;: &quot;Aponte para um bloco para ver o nome dele.&quot;, &quot;layer&quot;: &quot;Camada {n}&quot;, &quot;floor&quot;: &quot;Camada {n}, o chão&quot;, &quot;roof&quot;: &quot;Camada {n}, o teto&quot;, &quot;copy&quot;: &quot;Copiar&quot;, &quot;copied&quot;: &quot;Copiado&quot;, &quot;press&quot;: &quot;Aperte Ctrl+C&quot;}">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Wiki do Core</span></a>
+  <details class="languages">
+    <summary><svg viewBox="0 0 11 11" width="22" height="22" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h5v1H3zM1 2h1V1h1v1H2v1H1zM8 1h1v1h1v1H9V2H8zM0 3h1v5H0zM10 3h1v5h-1zM1 8h1v1h1v1H2V9H1zM9 8h1v1H9v1H8V9h1zM3 10h5v1H3zM5 1h1v9H5zM1 5h9v1H1zM3 2h1v1H3zM7 2h1v1H7zM3 8h1v1H3zM7 8h1v1H7z"/></svg><span>Português</span><b class="hidden">Mudar o idioma</b></summary>
+    <ul><li><a href='../troubleshooting.html' data-language='en' lang='en' hreflang='en'>English</a></li><li><a href='../pt/troubleshooting.html' data-language='pt' lang='pt-BR' hreflang='pt-BR' aria-current=true>Português</a></li><li><a href='../es/troubleshooting.html' data-language='es' lang='es' hreflang='es'>Español</a></li><li><a href='../ru/troubleshooting.html' data-language='ru' lang='ru' hreflang='ru'>Русский</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>Páginas</summary>
+    <nav aria-label="Páginas da wiki"><ul><li><a href='index.html'><img src='../img/arc_core.png' alt='' width='24' height='24'>Início</a></li><li><a href='inputs.html'><img src='../img/arc_coupler.png' alt='' width='24' height='24'>Rotação, Source e mana</a></li><li><a href='engine.html'><img src='../img/arc_engine.png' alt='' width='24' height='24'>Motor de Convergência</a></li><li><a href='difficulty.html'><img src='../img/arc_boss.png' alt='' width='24' height='24'>Mudanças no jogo</a></li><li><a href='config.html'><img src='../img/arc_gear.png' alt='' width='24' height='24'>Arquivo de configuração</a></li><li><a href='pack-makers.html'><img src='../img/arc_fixed.png' alt='' width='24' height='24'>Para quem faz modpacks</a></li><li><a href='troubleshooting.html' aria-current=page><img src='../img/arc_bug.png' alt='' width='24' height='24'>Solução de problemas</a><ul><li><a href='#no-rotation'>A máquina mostra 0 SU</a></li><li><a href='#empty-hatch'>Uma entrada de Source ou de mana fica vazia</a></li><li><a href='#does-not-form'>O multibloco não se forma</a></li><li><a href='#no-recipes'>O Motor de Convergência não tem receitas</a></li><li><a href='#no-boss'>A receita terminou e o chefe não veio</a></li><li><a href='#too-hard'>Tudo bate forte demais</a></li><li><a href='#report'>Avise de um bug</a></li></ul></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>Solução de problemas</h1>
+<p class="lead">Abra o controlador primeiro. Ele lista cada entrada do Arcvolt e mostra em vermelho as que estão sem nada.</p>
+
+<h2 id="no-rotation">A máquina mostra 0 SU</h2>
+<ul>
+  <li>As aberturas do Acoplador Cinético (Kinetic Coupler) estão apagadas? Então nenhuma rotação chega até ele. Veja se o eixo encosta na ponta aberta do acoplador e se a rede não está sobrecarregada.</li>
+  <li>As aberturas brilham, mas a máquina ainda mostra 0? Então a traseira do acoplador não está encostada na frente da Entrada de Rotação (Kinetic Input Hatch), ou a entrada foi desligada com um Soft Mallet (martelo do GregTech). Para consertar o primeiro caso, quebre o acoplador, agache e clique na frente da entrada com ele.</li>
+  <li>Aparece um número, mas é pouco? Cada acoplador entrega 32 SU por RPM. Aumente a velocidade, ou ponha mais uma entrada se a máquina aceitar mais de uma.</li>
+</ul>
+
+<h2 id="empty-hatch">Uma entrada de Source ou de mana fica vazia</h2>
+<ul>
+  <li><strong>Source</strong>: o jarro ou o relé precisa encostar na frente da Entrada de Source (Source Input Hatch), não num dos lados. Um Relé de Source precisa ter Source próprio para repassar, então confira a ligação dele com o jarro.</li>
+  <li><strong>Mana</strong>: veja se o dispersor tem mana, se aponta para a Entrada de Mana (Mana Input Hatch) e se nada bloqueia o caminho.</li>
+  <li>Uma entrada desligada, por exemplo com um Soft Mallet, não recebe nada.</li>
+</ul>
+
+<h2 id="does-not-form">O multibloco não se forma</h2>
+<ul>
+  <li>O Motor de Convergência (Convergence Engine) aceita as três entradas. O Vacuum Freezer (multibloco do GregTech que resfria materiais) aceita só a de rotação, e só uma. Seu modpack pode adicionar outras máquinas que aceitam.</li>
+  <li>No Motor de Convergência, procure vidro numa aresta, um canto que não seja LuV Machine Casing, uma Energy Hatch abaixo de LuV ou acima de UV, uma Maintenance Hatch ou outra peça que não está na lista, ou algo esquecido dentro da câmara.</li>
+  <li>O Motor exige números exatos de algumas entradas. Compare as suas com a <a href="engine.html#parts">lista de peças</a>.</li>
+</ul>
+
+<h2 id="no-recipes">O Motor de Convergência não tem receitas</h2>
+<p>O mod não traz nenhuma. O pack Arcvolt traz. Em outro pack, <a href="pack-makers.html#engine">adicione-as com o KubeJS</a>.</p>
+
+<h2 id="no-boss">A receita terminou e o chefe não veio</h2>
+<p>A tela do controlador diz o motivo. A <a href="engine.html#messages">tabela de mensagens</a> explica o que fazer em cada caso.</p>
+
+<h2 id="too-hard">Tudo bate forte demais</h2>
+<p>O mod deixa monstros e chefes mais fortes. <a href="difficulty.html#off">Diminua ou desligue isso</a> no arquivo de configuração. O dano do Harbinger fica em <code>config/cataclysm-common.toml</code>.</p>
+
+<h2 id="report">Avise de um bug</h2>
+<p>Abra um post no fórum <strong>mod-bugs</strong> do <a href="https://discord.gg/yPHehdCnrg">Discord</a>, ou deixe um comentário na página do mod na CurseForge. Inclua:</p>
+<ol>
+  <li>A versão do mod, e o modpack que você joga ou a sua versão do Forge</li>
+  <li>O que você fez, o que esperava e o que aconteceu</li>
+  <li>O arquivo <code>logs/latest.log</code>, ou o relatório de crash</li>
+</ol>
+<footer>
+  <p>Esta wiki descreve o Arcvolt Core 0.6 para Minecraft 1.20.1 (Forge). Travou em algo ou achou um erro aqui? Pergunte no <a href="https://discord.gg/yPHehdCnrg">Discord</a>, onde se fala inglês e português.</p>
+  <p>O Arcvolt Core é software livre sob a LGPLv3, feito sobre GregTech CEu Modern, Create, Ars Nouveau e Botania. Ele não é feito nem aprovado pelos autores desses mods, pela Mojang ou pela Microsoft.</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>
