@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hans" data-language="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帮助 | Arcvolt Core wiki</title>
+<meta name="description" content="安装、检查是否生效，以及常见问题。">
+<meta property="og:title" content="帮助 | Arcvolt Core wiki">
+<meta name="theme-color" content="#1a1440">
+<link rel="alternate" hreflang="en" href="https://rakjsu.github.io/arcvolt-wiki/help.html">
+<link rel="alternate" hreflang="pt-BR" href="https://rakjsu.github.io/arcvolt-wiki/pt/help.html">
+<link rel="alternate" hreflang="es" href="https://rakjsu.github.io/arcvolt-wiki/es/help.html">
+<link rel="alternate" hreflang="ru" href="https://rakjsu.github.io/arcvolt-wiki/ru/help.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://rakjsu.github.io/arcvolt-wiki/zh/help.html">
+<link rel="icon" href="../img/arc_core.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Golos+Text:wght@400;700&amp;family=Handjet:wght@600&amp;family=Jersey+20&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-help" data-words="{&quot;copy&quot;: &quot;复制&quot;, &quot;copied&quot;: &quot;已复制&quot;, &quot;press&quot;: &quot;请按Ctrl+C&quot;}">
+<a class="skip" href="#main">跳到正文</a>
+<header class="side"><div>
+  <a class="brand" href="index.html"><img src="../img/logo.png" alt="Arcvolt"><span>Core wiki</span></a>
+  <details class="languages">
+    <summary><span>简体中文</span><b class="hidden">切换语言</b></summary>
+    <ul><li><a href="../help.html" data-language="en" lang="en" hreflang="en">English</a></li><li><a href="../pt/help.html" data-language="pt" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="../es/help.html" data-language="es" lang="es" hreflang="es">Español</a></li><li><a href="../ru/help.html" data-language="ru" lang="ru" hreflang="ru">Русский</a></li><li><a href="../zh/help.html" data-language="zh" lang="zh-Hans" hreflang="zh-Hans" aria-current=true>简体中文</a></li></ul>
+  </details>
+  <details class="menu" open>
+    <summary>页面</summary>
+    <nav aria-label="页面"><ul><li><a href="index.html"><img src="../img/arc_core.png" alt="" width="24" height="24">首页</a></li><li><a href="recipes.html"><img src="../img/arc_gear.png" alt="" width="24" height="24">配方</a></li><li><a href="giants.html"><img src="../img/arc_boss.png" alt="" width="24" height="24">巨怪</a></li><li><a href="mods.html"><img src="../img/arc_fixed.png" alt="" width="24" height="24">对其他模组的改动</a></li><li><a href="help.html" aria-current=page><img src="../img/arc_bug.png" alt="" width="24" height="24">帮助</a><ul><li><a href="#install">安装</a></li><li><a href="#questions">常见问题</a></li><li><a href="#makers">致整合包作者</a></li><li><a href="#bugs">报告错误</a></li></ul></li></ul></nav>
+  </details>
+</div></header>
+<main id="main">
+<h1>帮助</h1>
+<p class="lead">安装、检查是否生效，以及常见问题。</p>
+<h2 id="install">安装</h2>
+<ol class="steps"><li>为Minecraft 1.21.1安装NeoForge 21.1.268或更高版本。</li><li>把Core的jar文件放进服务器和每位玩家游戏的<code>mods</code>文件夹。</li><li>如果有Arcvolt Core 0.6.0或更早的版本，请删除。</li></ol>
+<h2 id="questions">常见问题</h2>
+<dl class="start"><dt>安装后没看到新东西</dt><dd>没有此处提到的模组时，这是正常的。Core不添加方块或物品。</dd><dt>第10天之前出现了巨怪</dt><dd>有人使用了刷怪蛋、命令或药水，或者它在安装Core之前就已存在。</dd><dt>可以加到旧世界吗？</dt><dd>可以。配方、箱子和巨怪会立即改变；已打开的箱子和已生成的建筑保持不变。请先备份。</dd><dt>可以移除吗？</dt><dd>可以。它不会留下方块或物品。</dd></dl>
+<h2 id="makers">致整合包作者</h2>
+<p>任何整合包都可以使用Core，无论公开与否。如果你的整合包要修改<a href="recipes.html">配方</a>页面中的配方，请使用KubeJS或CraftTweaker，因为Core的数据包位于各模组数据包之上。</p>
+<h2 id="bugs">报告错误</h2>
+<p>请提供<code>logs/latest.log</code>、Core的版本以及你当时在做什么。</p>
+<footer>
+  <p>本百科介绍适用于Minecraft 1.21.1（NeoForge）的Arcvolt Core 0.12.0。遇到困难或发现错误？请在<a href="https://discord.gg/yPHehdCnrg">Discord</a>提问，或在<a href="https://github.com/Rakjsu/arcvolt-core">GitHub</a>提交问题。</p>
+  <p>Arcvolt Core是采用LGPLv3许可证的自由软件，并非由此处提到的模组作者、Mojang或Microsoft制作或认可。</p>
+</footer>
+</main>
+<script src="../wiki.js" defer></script>
+</body>
+</html>

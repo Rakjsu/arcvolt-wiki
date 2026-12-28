@@ -7,6 +7,7 @@
   --code: ui-monospace, "Cascadia Code", Consolas, monospace;
 }
 /* Neither of the two typefaces above has Russian letters. */
+:lang(zh) { --display: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; --body: var(--display); }
 :lang(ru) { --display: "Handjet", "Trebuchet MS", sans-serif; --body: "Golos Text", "Segoe UI", system-ui, sans-serif; }
 * { box-sizing: border-box; }
 html { background: var(--sky); color: var(--ink); }
@@ -94,7 +95,7 @@ code { font-variant-ligatures: none; }
 .hero p { margin: 0; font-size: 1.15rem; line-height: 1.5; }
 .lanes { list-style: none; padding: 0; margin: 0; max-width: none; }
 .lanes li + li { margin-top: .6rem; }
-.lanes a { display: grid; grid-template-columns: 64px 7rem 1fr; gap: 0 1.25rem; align-items: center; background: var(--night); border-left: 8px solid var(--flow); padding: .8rem 1.1rem; color: var(--ink); text-decoration: none; }
+.lanes a { display: grid; grid-template-columns: 48px 13rem 1fr; gap: 0 1.25rem; align-items: center; background: var(--night); border-left: 8px solid var(--flow); padding: .8rem 1.1rem; color: var(--ink); text-decoration: none; }
 .lanes a:hover { background: var(--panel); }
 .lanes img { image-rendering: pixelated; }
 .lanes strong { font: 1.8rem/1 var(--display); overflow-wrap: anywhere; color: var(--flow); }
@@ -106,21 +107,14 @@ code { font-variant-ligatures: none; }
 .grid3 li { margin: 0; background: var(--panel); display: grid; place-items: center; text-align: center; font-size: .86rem; line-height: 1.2; padding: .3rem; }
 .grid3 .empty { background: var(--night); }
 
-/* ---- the engine, layer by layer ---- */
-.builder { display: grid; grid-template-columns: auto auto minmax(11rem, 1fr); gap: 1.5rem; align-items: start; background: var(--night); border: 4px solid var(--line); padding: 1.5rem; }
-.layers { display: flex; flex-direction: column-reverse; gap: 4px; }
-.layers button { font: 700 1rem var(--body); color: var(--ink); background: var(--panel); border: 0; padding: .6rem .9rem; text-align: left; cursor: pointer; }
-.layers button:hover { background: var(--line); }
-.layers button[aria-pressed=true] { background: var(--brass); color: var(--night); }
-.tiles { display: grid; grid-template-columns: repeat(5, clamp(2.6rem, 8vw, 4rem)); gap: 2px; }
-.tiles button { padding: 0; border: 0; background: none; line-height: 0; cursor: pointer; }
-.tiles img { width: 100%; image-rendering: pixelated; }
-.tiles .same { outline: 3px solid var(--ink); outline-offset: -3px; }
-.where { margin: .35rem 0; text-align: center; color: var(--soft); font-size: .95rem; }
-.legend .told { margin: 0 0 .8rem; min-height: 3.2em; font-weight: 700; }
-.legend ul { list-style: none; padding: 0; margin: 0; }
-.legend li { display: flex; gap: .6rem; align-items: center; line-height: 1.25; font-size: .96rem; }
-.legend img { width: 28px; image-rendering: pixelated; }
+/* ---- recipes and the days ---- */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.25rem; }
+.cards figure { margin: 0; background: #1e1b2a; border: 4px solid var(--line); }
+.cards figure > img { border: 0; image-rendering: pixelated; }
+.cards figcaption { margin: 0; padding: .55rem .9rem; background: var(--panel); color: var(--ink); font-weight: 700; }
+.days { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; max-width: 42rem; }
+.days i { display: grid; place-items: center; aspect-ratio: 1; font-style: normal; background: var(--night); color: var(--soft); }
+.days .no { background: #5a2440; } .days .yes { background: #d9504f; color: #fff; }
 
 footer { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 4px solid var(--line); color: var(--soft); font-size: .95rem; max-width: 46rem; }
 
@@ -135,9 +129,6 @@ footer { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 4px solid var(--l
   .menu summary { display: list-item; cursor: pointer; font-weight: 700; padding: .4rem 0; color: var(--brass); }
   .side li ul { display: none; }
   main { padding-top: 1.75rem; }
-  .builder { grid-template-columns: 1fr; padding: 1rem; }
-  .layers { flex-flow: row wrap; }
-  .floor { justify-self: center; }
 }
 @media (max-width: 48rem) {
   .hero { display: block; min-height: 0; }
@@ -147,6 +138,7 @@ footer { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 4px solid var(--l
 @media (max-width: 34rem) {
   .lanes a { grid-template-columns: 48px 1fr; }
   .lanes img { grid-row: span 2; }
-  .grid3 { grid-template-columns: repeat(3, 4.9rem); }
+
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.page-mods td + td { white-space: nowrap; }

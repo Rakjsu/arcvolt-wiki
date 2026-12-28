@@ -2,7 +2,6 @@
 // choice, to the language of the browser.
 const here = document.documentElement.dataset.language
 const words = JSON.parse(document.body.dataset.words)
-const root = here === 'en' ? '' : '../'
 const saved = {
   get: () => { try { return localStorage.getItem('language') } catch { return here } },
   set: language => { try { localStorage.setItem('language', language) } catch {} }
@@ -47,45 +46,7 @@ for (const box of document.querySelectorAll('.code')) {
   box.querySelector('figcaption').append(button)
 }
 
-// The Convergence Engine, layer by layer.
-const builder = document.querySelector('#builder')
-if (builder) {
-  const { layers, names } = JSON.parse(document.querySelector('#engine-data').textContent)
-  const [levels, tiles, told, legend] = ['.layers', '.tiles', '.told', '.legend ul'].map(s => builder.querySelector(s))
-  const image = kind => `<img src="${root}img/tile-${kind}.png" alt="" width="64" height="64">`
-  const point = kind => {
-    told.textContent = names[kind]
-    for (const tile of tiles.children) tile.classList.toggle('same', tile.dataset.kind === kind)
-  }
-  const show = number => {
-    [...levels.children].forEach((button, i) => button.setAttribute('aria-pressed', i === number))
-    const blocks = layers[number].flat()
-    tiles.replaceChildren(...blocks.map(kind => {
-      const tile = document.createElement('button')
-      tile.type = 'button'
-      tile.dataset.kind = kind
-      tile.setAttribute('aria-label', names[kind])
-      tile.innerHTML = image(kind)
-      for (const event of ['pointerenter', 'focus', 'click']) tile.addEventListener(event, () => point(kind))
-      return tile
-    }))
-    const count = {}
-    for (const kind of blocks) if (kind !== 'air') count[kind] = (count[kind] ?? 0) + 1
-    legend.innerHTML = Object.entries(count).sort((a, b) => a[1] - b[1])
-      .map(([kind, n]) => `<li>${image(kind)}<span>${n} × ${names[kind]}</span></li>`).join('')
-    told.textContent = words.point
-  }
-  layers.forEach((_, i) => {
-    const button = document.createElement('button')
-    button.type = 'button'
-    button.textContent = (i === 0 ? words.floor : i === layers.length - 1 ? words.roof : words.layer).replace('{n}', i + 1)
-    button.addEventListener('click', () => show(i))
-    levels.append(button)
-  })
-  show(2)
-}
-
-// The core on the home page: the same three spirals the Engine shows in the game.
+// The core on the home page: three spirals, one for each craft.
 const canvas = document.querySelector('#core')
 if (canvas) {
   const pen = canvas.getContext('2d')
